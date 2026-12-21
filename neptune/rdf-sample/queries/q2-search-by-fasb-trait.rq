@@ -1,0 +1,16 @@
+# Q2. Search by FASB trait: every fiscal-2024 year-end total whose concept FASB marks with the
+# "operating lease" trait (us-gaap 2026 meta module). No concept names are needed in the query.
+PREFIX xg:   <https://exbee.dev/ns/xbrl-graph#>
+PREFIX id:   <https://exbee.dev/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?company ?concept ?label ?value WHERE {
+  ?c xg:hasTrait <https://exbee.dev/id/concept/us-gaap-metaModel/OperatingLeaseMember> ;
+     xg:qname ?concept ; rdfs:label ?label .
+  ?f xg:concept ?c ;
+     xg:entity/rdfs:label ?company ;
+     xg:period/xg:end "2025-01-01T00:00:00"^^xsd:dateTime ;
+     xg:value ?value .
+  FILTER NOT EXISTS { ?f xg:onAxis ?anyAxis }
+}
+ORDER BY ?concept ?company

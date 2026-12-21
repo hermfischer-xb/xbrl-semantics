@@ -1,0 +1,24 @@
+# Q4. One standard section across filers: the operating lease maturity schedule from each filer's lease
+# note. The filer sections are found through the inferred graph (census section matches to the FASB
+# "Leases" topic), not by their titles, which differ. Each row says how the section was matched.
+# To run without inferred links, add: FROM NAMED graphs that exclude graph/inferred/... (see README).
+PREFIX xg:   <https://exbee.dev/ns/xbrl-graph#>
+PREFIX id:   <https://exbee.dev/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?company ?section ?route ?concept ?standard ?value WHERE {
+  ?m a xg:SectionMatch ;
+     xg:standardSection <https://exbee.dev/id/stdsec/fasb-2026/dis-leas> ;
+     xg:filerSection ?cube ;
+     xg:route ?route .
+  ?cube rdfs:label ?section ; xg:subtype "Details" .
+  ?f xg:inCube ?cube ;
+     xg:concept ?c ;
+     xg:entity/rdfs:label ?company ;
+     xg:period/xg:end "2025-01-01T00:00:00"^^xsd:dateTime ;
+     xg:value ?value .
+  FILTER NOT EXISTS { ?f xg:onAxis ?anyAxis }
+  ?c xg:qname ?concept ; xg:isStandard ?standard .
+  FILTER (CONTAINS(?concept, "PaymentsDue") || CONTAINS(?concept, "UndiscountedExcessAmount") || ?standard = false)
+}
+ORDER BY ?company ?concept

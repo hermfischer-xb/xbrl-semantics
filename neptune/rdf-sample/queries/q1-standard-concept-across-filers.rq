@@ -1,0 +1,18 @@
+# Q1. One standard concept across all filers: annual revenue from contracts with customers.
+# Joins on the shared concept IRI alone. The total is the fact with no axes: a fact on any axis
+# (a segment, a product line) is a breakdown, so FILTER NOT EXISTS keeps it out.
+PREFIX xg:   <https://exbee.dev/ns/xbrl-graph#>
+PREFIX id:   <https://exbee.dev/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?company ?period ?value ?unit WHERE {
+  ?f xg:concept <https://exbee.dev/id/concept/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax> ;
+     xg:entity/rdfs:label ?company ;
+     xg:period ?p ;
+     xg:unit/xg:oimValue ?unit ;
+     xg:value ?value .
+  ?p xg:oimValue ?period ; xg:days ?days .
+  FILTER (?days > 360)
+  FILTER NOT EXISTS { ?f xg:onAxis ?anyAxis }
+}
+ORDER BY ?company DESC(?period)

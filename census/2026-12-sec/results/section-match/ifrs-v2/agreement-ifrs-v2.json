@@ -1,0 +1,13 @@
+{
+ "eval_notes_with_learned_tb": 9521,
+ "eval_notes_with_strong_children": 4744,
+ "eval_child_agreement": 0.7072200113700966,
+ "eval_children": 7036,
+ "eval_note_majority_agreement": 0.7668634064080945,
+ "learn_child_agreement_in_sample": 0.6923614997202014,
+ "learn_children": 7148,
+ "learned": 49,
+ "targets": 87,
+ "stem_overlap": 15,
+ "stem_agree": 8
+}

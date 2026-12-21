@@ -1,0 +1,15 @@
+company,total,customConcept,customLabel,weight,value
+Warby Parker Inc.,us-gaap:AccruedLiabilitiesCurrent,wrby:AccruedCharitableContributionsCurrent,"Accrued Charitable Contributions, Current",1,3315000
+Warby Parker Inc.,us-gaap:AccruedLiabilitiesCurrent,wrby:AccruedInventoryCostsCurrent,"Accrued Inventory Costs, Current",1,15273000
+Warby Parker Inc.,us-gaap:AccruedLiabilitiesCurrent,wrby:AccruedLegalFeesCurrent,"Accrued Legal Fees, Current",1,2338000
+Warby Parker Inc.,us-gaap:AccruedLiabilitiesCurrent,wrby:AccruedRetailExpensesCurrent,"Accrued Retail Expenses, Current",1,5929000
+Warby Parker Inc.,us-gaap:CommonStockCapitalSharesReservedForFutureIssuance,wrby:CommonStockSharesOutstandingExcludingUnvestedAndEarlyExercisedOptions,"Common Stock, Shares, Outstanding, Excluding Unvested and Early Exercised Options",1,
+Warby Parker Inc.,us-gaap:CommonStockCapitalSharesReservedForFutureIssuance,wrby:ShareBasedCompensationArrangementByShareBasedPaymentAwardEmployeeStockPurchasePlanAvailableNumber,"Share-based Compensation Arrangement by Share-based Payment Award, Employee Stock Purchase Plan, Available, Number",1,
+Warby Parker Inc.,us-gaap:DeferredIncomeTaxLiabilities,wrby:DeferredTaxLiabilitiesRightOfUseAssets,"Deferred Tax Liabilities, Right of Use Assets",1,45706000
+Warby Parker Inc.,us-gaap:DeferredTaxAssetsGross,wrby:DeferredTaxAssetsOperatingLeaseLiabilities,"Deferred Tax Assets, Operating Lease Liabilities",1,64021000
+Warby Parker Inc.,us-gaap:NetCashProvidedByUsedInOperatingActivities,wrby:IncreaseDecreaseInRightOfUseLeaseAssetsAndCurrentAndNonCurrentLeaseLiabilities,Increase (Decrease) in Right-of-use Lease Assets and Current and Non-current Lease Liabilities,1,1920000
+Zevia PBC,us-gaap:LiabilitiesCurrent,zvia:Accruedexpensesandothercurrentliabilitiesnet,AccruedExpensesAndOtherCurrentLiabilitiesNet,1,8340000
+Zevia PBC,us-gaap:NetCashProvidedByUsedInInvestingActivities,zvia:PaymentsToAcquirePropertyEquipmentAndSoftware,Payments To Acquire Property Equipment and Software,-1,283000
+Zevia PBC,us-gaap:NetIncomeLoss,zvia:AdjustmentToReallocateNetLossToControllingInterest,Adjustment to Reallocate Net Loss To Controlling Interest,1,
+Zevia PBC,us-gaap:StockholdersEquity,zvia:ClassACommonStockValue,Class A common stock value,1,61000
+Zevia PBC,us-gaap:StockholdersEquity,zvia:ClassBCommonStockValue,Class B common stock value,1,12000

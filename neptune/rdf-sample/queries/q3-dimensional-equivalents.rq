@@ -1,0 +1,26 @@
+# Q3. A line item and its axis-member equivalent found together. FASB's concept-dimensional-equivalent
+# arcs say, for example, that LeaseholdImprovementsGross equals PropertyPlantAndEquipmentGross on
+# PropertyPlantAndEquipmentByTypeAxis = LeaseholdImprovementsMember. A filer may report either form;
+# this query finds both and says which form each filer used.
+PREFIX xg:   <https://exbee.dev/ns/xbrl-graph#>
+PREFIX id:   <https://exbee.dev/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?company ?lineItem ?value ?reportedAs WHERE {
+  ?eq a xg:DimensionalEquivalence ;
+      xg:concept ?x ; xg:equivalentConcept ?y ; xg:axis ?axis ; xg:member ?member .
+  ?x xg:qname ?lineItem . ?y xg:qname ?yQ .
+  ?axis xg:qname ?axisQ . ?member xg:qname ?memberQ .
+  {
+    ?f xg:concept ?x ; xg:dimSignature "" .            # reported as the line item, on no axis
+  } UNION {
+    ?f xg:concept ?y ; ?axis ?member ; xg:dimSignature ?sig .   # the axis is a predicate from fact to member
+  }
+  # tested here, not inside the UNION: a FILTER in a UNION branch sees only that branch's variables
+  FILTER (!BOUND(?sig) || ?sig = CONCAT(?axisQ, "=", ?memberQ))   # on that axis and no other
+  BIND (IF(BOUND(?sig), CONCAT(?yQ, " [", ?sig, "]"), "line item") AS ?reportedAs)
+  ?f xg:entity/rdfs:label ?company ;
+     xg:period/xg:end "2025-01-01T00:00:00"^^xsd:dateTime ;
+     xg:value ?value .
+}
+ORDER BY ?lineItem ?company

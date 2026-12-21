@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Derived from FASB / IFRS Foundation taxonomies: build locally (see SOURCES.md)
+common/standard-sections/generated/
+census/2026-12-sec/scripts/custom-concept-census/fasb-meta-2026
+census/2026-12-sec/scripts/fasb-section-match/*.json
+census/2026-12-sec/scripts/fasb-section-match/ifrs/*.json
+census/2026-12-sec/scripts/fasb-section-match/srt/*.json
+census/2026-12-sec/scripts/fasb-section-match/ifrs/*.xsd
+
+# Run outputs and large files (published as release assets, not in git)
+census/2026-12-sec/scripts/**/out*/
+census/2026-12-sec/scripts/**/per-filing*.csv
+census/2026-12-sec/scripts/**/feed*.tsv
+census/2026-12-sec/results/section-sample/sections-sample-final.csv
+neptune/rdf-sample/nquads/

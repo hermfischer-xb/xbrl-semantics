@@ -1,0 +1,79 @@
+@prefix xg:   <https://exbee.dev/ns/xbrl-graph#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Vocabulary of the RDF sample. A research vocabulary, not a published standard. Where a term follows the
+# published Public Working Draft of the XBRL "Tavi" specification (OIM Taxonomy 1.0) or the OIM 1.0
+# Recommendation, the comment says so.
+
+# ---------------------------------------------------------------- classes
+xg:Filing    a rdfs:Class ; rdfs:comment "One SEC submission (accession number). Its own named graph holds everything it reported." .
+xg:Fact      a rdfs:Class ; rdfs:comment "One reported value with its core dimensions (Tavi PWD: concept, entity, period, unit, language) and any taxonomy-defined dimensions. Facts identical in every aspect and value are merged." .
+xg:Concept   a rdfs:Class ; rdfs:comment "A reportable concept. IRIs carry no taxonomy year, so us-gaap:Revenues is one node for every filing year." .
+xg:Abstract  a rdfs:Class ; rdfs:comment "A heading concept that holds no values." .
+xg:LineItems a rdfs:Class ; rdfs:comment "The line-items heading of a dimensional table." .
+xg:Table     a rdfs:Class ; rdfs:comment "An XBRL hypercube (table) heading." .
+xg:Dimension a rdfs:Class ; rdfs:comment "An axis (Tavi PWD: dimension object). Each axis is also an rdf:Property from fact to member." .
+xg:Member    a rdfs:Class ; rdfs:comment "A member of an axis (Tavi PWD: member object)." .
+xg:Entity    a rdfs:Class ; rdfs:comment "The reporting entity; for SEC filings the CIK." .
+xg:Period    a rdfs:Class ; rdfs:comment "A shared period node. Times follow OIM 1.0: an end date of 2024-12-31 is 2025-01-01T00:00:00." .
+xg:Unit      a rdfs:Class ; rdfs:comment "A shared unit node, e.g. iso4217:USD or iso4217:USD/xbrli:shares." .
+xg:Cube      a rdfs:Class ; rdfs:comment "A filer section (link role): a statement, note, table, details or policies page. Tavi PWD: a fact can exist in one or more cubes." .
+xg:SummationRelationship a rdfs:Class ; rdfs:comment "A filer calculation: item adds into total with a weight (+1 or -1)." .
+xg:Trait     a rdfs:Class ; rdfs:comment "A FASB meta-module trait, such as operating lease or expense." .
+xg:DimensionalEquivalence a rdfs:Class ; rdfs:comment "FASB concept-dimensional-equivalent: concept X equals equivalentConcept on axis = member." .
+xg:StandardSection a rdfs:Class ; rdfs:comment "A FASB standard section at census level: a disclosure topic (dis-leas) or a statement (sfp, soi, soc, scf, she)." .
+xg:StandardNetwork a rdfs:Class ; rdfs:comment "One FASB network (role) within a standard section." .
+xg:SectionMatch a rdfs:Class ; rdfs:comment "Inferred: a filer section matched to a standard section, with how it was matched. Kept in its own named graph." .
+
+# ---------------------------------------------------------------- facts
+xg:concept   a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Concept ; rdfs:comment "Tavi PWD core dimension xbrl:concept." .
+xg:entity    a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Entity ; rdfs:comment "Tavi PWD core dimension xbrl:entity." .
+xg:period    a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Period ; rdfs:comment "Tavi PWD core dimension xbrl:period. Absent for 'forever' contexts." .
+xg:unit      a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Unit ; rdfs:comment "Tavi PWD core dimension xbrl:unit. Numeric facts only." .
+xg:language  a rdf:Property ; rdfs:domain xg:Fact ; rdfs:comment "Tavi PWD core dimension xbrl:language (BCP 47 tag). Text facts only; the value literal carries the same tag." .
+xg:onAxis    a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Dimension ; rdfs:comment "Each axis the fact is on. A fact on no axis is the total: test with FILTER NOT EXISTS { ?f xg:onAxis ?a }." .
+xg:dimSignature a rdf:Property ; rdfs:domain xg:Fact ; rdfs:comment "Sorted 'axis=member' pairs joined by '|'; empty for a fact on no axis. Lets a query require 'this axis and no other'." .
+xg:value     a rdf:Property ; rdfs:comment "The value: xsd:decimal for numbers, xsd:boolean, xsd:date, xsd:duration, or a language-tagged string." .
+xg:decimals  a rdf:Property ; rdfs:comment "Reported precision (decimals attribute); absent when infinite." .
+xg:isNil     a rdf:Property ; rdfs:comment "True for a nil fact (reported as no value)." .
+xg:enumerationValue a rdf:Property ; rdfs:comment "For extensible-enumeration facts: the member(s) the value names." .
+xg:inCube    a rdf:Property ; rdfs:domain xg:Fact ; rdfs:range xg:Cube ; rdfs:comment "Every filer section whose presentation tree holds the fact's concept and all its axes (the census rule)." .
+xg:sourceElementId a rdf:Property ; rdfs:comment "The id of the inline XBRL element(s) in the filing's HTML that carried the fact." .
+xg:filing    a rdf:Property ; rdfs:range xg:Filing .
+
+# ---------------------------------------------------------------- concepts and taxonomy
+xg:qname     a rdf:Property ; rdfs:comment "prefix:localName, with the standard prefix (us-gaap, srt, dei, ...) or the filer's prefix." .
+xg:isStandard a rdf:Property ; rdfs:comment "True for concepts and members of published taxonomies; false for filer-defined (custom) ones." .
+xg:definedBy a rdf:Property ; rdfs:comment "For a custom concept or member: the filing that defined it. Custom IRIs are filing-local." .
+xg:definition a rdf:Property ; rdfs:comment "The taxonomy's documentation text for the concept." .
+xg:periodType a rdf:Property . xg:balance a rdf:Property . xg:baseType a rdf:Property . xg:dataType a rdf:Property .
+xg:taxonomyYear a rdf:Property ; rdfs:comment "Year of the taxonomy the definition was read from." .
+xg:hasTrait  a rdf:Property ; rdfs:range xg:Trait ; rdfs:comment "FASB trait-concept arc, read as concept hasTrait trait." .
+xg:subclassOf a rdf:Property ; rdfs:comment "FASB class-subclass arc, read as subclass subclassOf class." .
+xg:equivalentConcept a rdf:Property . xg:axis a rdf:Property . xg:member a rdf:Property .
+
+# ---------------------------------------------------------------- sections and relationships
+xg:role a rdf:Property . xg:category a rdf:Property . xg:subtype a rdf:Property . xg:sortCode a rdf:Property .
+xg:presents  a rdf:Property ; rdfs:domain xg:Cube ; rdfs:comment "A concept, axis or member in the section's presentation tree." .
+xg:parentNote a rdf:Property ; rdfs:domain xg:Cube ; rdfs:range xg:Cube ; rdfs:comment "For a tables, details or policies section: its note, by exact title or 'Title - ...' prefix." .
+xg:total a rdf:Property . xg:item a rdf:Property . xg:weight a rdf:Property . xg:arcrole a rdf:Property . xg:cube a rdf:Property .
+xg:section a rdf:Property ; rdfs:domain xg:StandardNetwork ; rdfs:range xg:StandardSection .
+xg:contains a rdf:Property ; rdfs:domain xg:StandardNetwork ; rdfs:range xg:Concept .
+
+# ---------------------------------------------------------------- inferred section matches
+xg:filerSection a rdf:Property ; rdfs:range xg:Cube .
+xg:standardSection a rdf:Property ; rdfs:range xg:StandardSection .
+xg:route a rdf:Property ; rdfs:comment "How the match was made: strong (concept overlap), title (statement title), tb (the note's text-block concept), inherited-exact or inherited-prefix (from the parent note), unit (statement by best unit)." .
+xg:overlap a rdf:Property . xg:score a rdf:Property . xg:margin a rdf:Property ; rdfs:comment "Overlap with the best standard section, as a share of the section's line items, and as a multiple of the runner-up's overlap." .
+xg:runnerUp a rdf:Property . xg:method a rdf:Property . xg:runDate a rdf:Property .
+
+# ---------------------------------------------------------------- filings, entities, periods, units
+xg:accession a rdf:Property . xg:form a rdf:Property . xg:filingDate a rdf:Property . xg:company a rdf:Property .
+xg:source a rdf:Property ; rdfs:comment "The filing's folder in the SEC EDGAR archive." .
+xg:scheme a rdf:Property . xg:identifier a rdf:Property .
+xg:start a rdf:Property . xg:end a rdf:Property ; rdfs:comment "Period start and end as xsd:dateTime, OIM convention; an instant has only an end." .
+xg:days a rdf:Property ; rdfs:comment "Length of a duration in days, for selecting annual or quarterly periods. A convenience, not part of OIM." .
+xg:oimValue a rdf:Property ; rdfs:comment "The period or unit as an OIM 1.0 string (2024-01-01T00:00:00/2025-01-01T00:00:00; iso4217:USD/xbrli:shares)." .
+xg:code a rdf:Property ; rdfs:comment "The census code of a standard section (dis-leas, sfp, ...)." .

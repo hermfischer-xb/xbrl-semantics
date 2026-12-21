@@ -1,0 +1,29 @@
+company,concept,label,value
+Zevia PBC,us-gaap:IncreaseDecreaseInOperatingLeaseLiability,Increase (Decrease) in Operating Lease Liability,-635000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue,"Lessee, Operating Lease, Liability, to be Paid",274882000
+Zevia PBC,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue,"Lessee, Operating Lease, Liability, to be Paid",1424000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueAfterYearFive,"Lessee, Operating Lease, Liability, to be Paid, after Year Five",68170000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths,"Lessee, Operating Lease, Liability, to be Paid, Year One",32333000
+Zevia PBC,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths,"Lessee, Operating Lease, Liability, to be Paid, Year One",668000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFive,"Lessee, Operating Lease, Liability, to be Paid, Year Five",34064000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFour,"Lessee, Operating Lease, Liability, to be Paid, Year Four",43111000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearThree,"Lessee, Operating Lease, Liability, to be Paid, Year Three",47957000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearTwo,"Lessee, Operating Lease, Liability, to be Paid, Year Two",49247000
+Zevia PBC,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearTwo,"Lessee, Operating Lease, Liability, to be Paid, Year Two",756000
+Warby Parker Inc.,us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount,"Lessee, Operating Lease, Liability, Undiscounted Excess Amount",49527000
+Zevia PBC,us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount,"Lessee, Operating Lease, Liability, Undiscounted Excess Amount",111000
+Warby Parker Inc.,us-gaap:OperatingLeaseCost,"Operating Lease, Cost",34915000
+Zevia PBC,us-gaap:OperatingLeaseCost,"Operating Lease, Cost",715000
+Zevia PBC,us-gaap:OperatingLeaseExpense,"Operating Lease, Expense",587000
+Zevia PBC,us-gaap:OperatingLeaseImpairmentLoss,"Operating Lease, Impairment Loss",300000
+Warby Parker Inc.,us-gaap:OperatingLeaseLiability,"Operating Lease, Liability",225355000
+Zevia PBC,us-gaap:OperatingLeaseLiability,"Operating Lease, Liability",1313000
+Warby Parker Inc.,us-gaap:OperatingLeaseLiabilityCurrent,"Operating Lease, Liability, Current",20235000
+Zevia PBC,us-gaap:OperatingLeaseLiabilityCurrent,"Operating Lease, Liability, Current",587000
+Warby Parker Inc.,us-gaap:OperatingLeaseLiabilityNoncurrent,"Operating Lease, Liability, Noncurrent",205120000
+Zevia PBC,us-gaap:OperatingLeaseLiabilityNoncurrent,"Operating Lease, Liability, Noncurrent",726000
+Warby Parker Inc.,us-gaap:OperatingLeaseRightOfUseAsset,"Operating Lease, Right-of-Use Asset",171284000
+Zevia PBC,us-gaap:OperatingLeaseRightOfUseAsset,"Operating Lease, Right-of-Use Asset",1099000
+Warby Parker Inc.,us-gaap:OperatingLeaseWeightedAverageDiscountRatePercent,"Operating Lease, Weighted Average Discount Rate, Percent",0.055
+Zevia PBC,us-gaap:OperatingLeaseWeightedAverageDiscountRatePercent,"Operating Lease, Weighted Average Discount Rate, Percent",0.076
+Zevia PBC,us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability,Right-of-Use Asset Obtained in Exchange for Operating Lease Liability,0

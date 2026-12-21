@@ -1,0 +1,17 @@
+# Q5. Custom concepts placed under a standard calculation total. A filer-defined concept has no shared
+# meaning, but the filer's own calculation says which standard total it adds into, and with what sign.
+PREFIX xg:   <https://exbee.dev/ns/xbrl-graph#>
+PREFIX id:   <https://exbee.dev/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?company ?total ?customConcept ?customLabel ?weight ?value WHERE {
+  ?r a xg:SummationRelationship ; xg:total ?t ; xg:item ?i ; xg:weight ?weight .
+  ?t xg:isStandard true ; xg:qname ?total .
+  ?i xg:isStandard false ; xg:qname ?customConcept ; rdfs:label ?customLabel ;
+     xg:definedBy/xg:company ?company .
+  OPTIONAL {
+    ?f xg:concept ?i ; xg:dimSignature "" ; xg:value ?value ;
+       xg:period/xg:end "2025-01-01T00:00:00"^^xsd:dateTime .
+  }
+}
+ORDER BY ?company ?total ?customConcept

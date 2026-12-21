@@ -1,0 +1,20 @@
+company,lineItem,value,reportedAs
+Warby Parker Inc.,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,-1938000,line item
+Warby Parker Inc.,us-gaap:AdditionalPaidInCapital,1029220000,line item
+Zevia PBC,us-gaap:AdditionalPaidInCapital,186148000,line item
+Zevia PBC,us-gaap:AdditionalPaidInCapital,186148000,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest [us-gaap:StatementEquityComponentsAxis=us-gaap:AdditionalPaidInCapitalMember]
+Warby Parker Inc.,us-gaap:ConstructionInProgressGross,20460000,us-gaap:PropertyPlantAndEquipmentGross [us-gaap:PropertyPlantAndEquipmentByTypeAxis=us-gaap:ConstructionInProgressMember]
+Zevia PBC,us-gaap:FiniteLivedCustomerRelationshipsGross,3007000,us-gaap:FiniteLivedIntangibleAssetsGross [us-gaap:FiniteLivedIntangibleAssetsByMajorClassAxis=us-gaap:CustomerRelationshipsMember]
+Warby Parker Inc.,us-gaap:FurnitureAndFixturesGross,36037000,us-gaap:PropertyPlantAndEquipmentGross [us-gaap:PropertyPlantAndEquipmentByTypeAxis=us-gaap:FurnitureAndFixturesMember]
+Zevia PBC,us-gaap:FurnitureAndFixturesGross,804000,us-gaap:PropertyPlantAndEquipmentGross [us-gaap:PropertyPlantAndEquipmentByTypeAxis=us-gaap:FurnitureAndFixturesMember]
+Zevia PBC,us-gaap:IndefiniteLivedTrademarks,3000000,us-gaap:IndefiniteLivedIntangibleAssetsExcludingGoodwill [us-gaap:IndefiniteLivedIntangibleAssetsByMajorClassAxis=us-gaap:TrademarksMember]
+Warby Parker Inc.,us-gaap:LeaseholdImprovementsGross,189890000,us-gaap:PropertyPlantAndEquipmentGross [us-gaap:PropertyPlantAndEquipmentByTypeAxis=us-gaap:LeaseholdImprovementsMember]
+Zevia PBC,us-gaap:LeaseholdImprovementsGross,1215000,us-gaap:PropertyPlantAndEquipmentGross [us-gaap:PropertyPlantAndEquipmentByTypeAxis=us-gaap:LeaseholdImprovementsMember]
+Zevia PBC,us-gaap:MinorityInterest,-21934000,line item
+Zevia PBC,us-gaap:MinorityInterest,-21934000,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest [us-gaap:StatementEquityComponentsAxis=us-gaap:NoncontrollingInterestMember]
+Warby Parker Inc.,us-gaap:NetIncomeLoss,-20390000,line item
+Warby Parker Inc.,us-gaap:RetainedEarningsAccumulatedDeficit,-687221000,line item
+Zevia PBC,us-gaap:RetainedEarningsAccumulatedDeficit,-121342000,line item
+Zevia PBC,us-gaap:RetainedEarningsAccumulatedDeficit,-121342000,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest [us-gaap:StatementEquityComponentsAxis=us-gaap:RetainedEarningsMember]
+Warby Parker Inc.,us-gaap:StockholdersEquity,340073000,line item
+Zevia PBC,us-gaap:StockholdersEquity,64879000,line item

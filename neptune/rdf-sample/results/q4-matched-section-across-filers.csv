@@ -1,0 +1,15 @@
+company,section,route,concept,standard,value
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue,true,274882000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueAfterYearFive,true,68170000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths,true,32333000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFive,true,34064000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFour,true,43111000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearThree,true,47957000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearTwo,true,49247000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount,true,49527000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,wrby:ExpectedProceedsFromTenantImprovementAllowanceCurrentYear,false,13600000
+Warby Parker Inc.,Leases - Future Minimum Operating Lease Payment,inherited-prefix,wrby:LesseeOperatingLeaseLeaseNotYetCommencedLiability,false,6900000
+Zevia PBC,Leases - Summary of Maturities of Lease Payments Under Non Cancelable Leases Were As Follows,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue,true,1424000
+Zevia PBC,Leases - Summary of Maturities of Lease Payments Under Non Cancelable Leases Were As Follows,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths,true,668000
+Zevia PBC,Leases - Summary of Maturities of Lease Payments Under Non Cancelable Leases Were As Follows,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearTwo,true,756000
+Zevia PBC,Leases - Summary of Maturities of Lease Payments Under Non Cancelable Leases Were As Follows,inherited-prefix,us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount,true,111000
