@@ -33,7 +33,7 @@ custom numeric facts, IFRS filers 64% with a text-block map learned from filings
 | `results/section-match/ifrs/` | IFRS filers against IFRS 2025 (v1). |
 | `results/section-match/ifrs-v2/` | The same with a text-block → topic map learned from filings: learned on one half of the filings (even sha1 of accession), evaluated on the other. `learned-table-ifrs-v2.csv` shows each text block's votes, `agreement-ifrs-v2.json` the held-out agreement. |
 | `results/section-match/srt/` | SRT pass: srt concepts in the matching key (S0), plus SRT 2026's 46 sections (S1), for US GAAP and IFRS filers. |
-| `results/section-sample/` | Every section of a 5% sample of filings (sha1(accession) mod 20 = 0), with score, margin, best and runner-up topic, grade and route. `sections-sample-ifrs.csv` is in git; `sections-sample-final.csv` (88 MB) is a release asset. |
+| `results/section-sample/` | Every section of a 5% sample of filings (sha1(accession) mod 20 = 0), with score, margin, best and runner-up topic, grade and route. `sections-sample-ifrs.csv` is in git; `sections-sample-final.csv` (88 MB) is in release [census-2026-12-sec](https://github.com/hermfischer-xb/xbrl-semantics/releases/tag/census-2026-12-sec), zipped. |
 | `scripts/` | The census code; see [`scripts/README.md`](scripts/README.md) to rerun it. |
 
 ## Reading the numbers
