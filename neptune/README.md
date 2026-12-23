@@ -12,3 +12,6 @@ leave out.
 The vocabulary is in [`../vocab/xbrl-graph.ttl`](../vocab/xbrl-graph.ttl). Facts carry the core
 dimensions of the Tavi working draft (concept, entity, period, unit, language) with OIM 1.0 value
 conventions, so filings from any regulator load into the same shape.
+
+For how FIBO could sit alongside the US GAAP, SRT and IFRS graphs, see
+[`../vocab/fibo-and-xbrl.md`](../vocab/fibo-and-xbrl.md).
