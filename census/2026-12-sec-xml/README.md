@@ -8,7 +8,8 @@ modelled with XBRL taxonomies and related to FIBO. It complements the
 [FIBO and XBRL](../../vocab/fibo-and-xbrl.md).
 
 Stage 1 counts filings by form type from EDGAR's quarterly indexes. Stage 2 inventories the 33 current
-XML technical specifications. No filings were read; stage 3, below, would read them.
+XML technical specifications. Stage 3 measures what filers actually report, from the SEC's structured
+data sets and a sample of 600 filings.
 
 ## Headline
 
@@ -120,7 +121,7 @@ carry no identifiers.
   in both rows.
 - The sum of filings over form types (2,616,778) is 108 more than the distinct accessions, because a few
   accessions are indexed under two form types.
-- Data points count what a schema allows, not what filers report. Stage 3 measures what is filled in.
+- Stage 2 data points count what a schema allows, not what filers report; stage 3 measures what is filled in.
 
 ## Reproduce
 
@@ -143,9 +144,100 @@ python3 scripts/xmlCensusSummary.py results/stage1/by-form-type.csv results/stag
 | `results/stage2/elements.csv` | Every leaf of every specification: path, type, base type, enumeration count, occurrence, table, documentation |
 | `results/stage2/specs.csv`, `submission-types.csv` | Schema files, roots and the submission types each specification lists |
 
-## Next: stage 3
+## Stage 3: what filers actually report
 
-Measure what filers actually report, for the high-volume forms (3/4/5, D, N-PORT, 13F, 144, 13D/G): how
-often each field is filled, and how often holdings carry an LEI, ISIN, CUSIP or FIGI. The SEC publishes
-structured data sets extracted from several of these forms, which would serve for this in place of
-reading each filing.
+Two sources, both fetched 2026-12-22:
+
+- **The SEC's structured data sets** for the eight XML forms that have one (SEC Data Library), latest
+  period: Forms 3/4/5, D, N-PORT, N-CEN, Regulation A and C for 2026 Q3, 13F for September to November
+  2026, N-MFP for the November 2026 month. Form 144, Schedules 13D and 13G, N-PX and ABS-EE have no
+  data set.
+- **A sample of complete submissions** for three of those without one: 200 each of Form 144,
+  Schedules 13D and 13G, and N-PX, drawn at random (seed 20261222) from 2026 Q3. ABS-EE was not sampled,
+  because its asset-level exhibits can be very large.
+
+### Identifiers on holdings
+
+The share of holding rows with a valid identifier. An identifier is *valid* when its check digit holds
+(LEI, CUSIP, ISIN) or its format does (FIGI). *None* is a placeholder saying there is none (`N/A`,
+`999999999`, `000000000`).
+
+| Data set | Holdings | Issuer LEI | CUSIP | ISIN | FIGI | Any valid |
+|---|---:|---:|---:|---:|---:|---:|
+| 13F information table (Sep–Nov 2026) | 4,234,472 | – | 99.4% | – | 10.4% | 99.5% |
+| N-MFP portfolio securities (Nov 2026) | 48,009 | 71.4% | 92.3% | 82.5% | – | 98.1% |
+| N-PORT holdings (2026 Q3) | 5,627,083 | 61.0% | 62.1% | 75.6% | – | 79.6% |
+| N-PORT, equity | 1,878,214 | 81.3% | 64.4% | 98.5% | – | 99.4% |
+| N-PORT, debt | 1,664,526 | 75.2% | 93.6% | 99.7% | – | 99.8% |
+| N-PORT, loans | 1,044,005 | 4.6% | 5.3% | 5.2% | – | 6.2% |
+| N-PORT, asset- and mortgage-backed | 442,417 | 68.8% | 99.2% | 99.8% | – | 99.9% |
+| N-PORT, foreign-exchange derivatives | 146,942 | 57.0% | 0.1% | 0.0% | – | 57.0% |
+
+- **Securities are well identified, loans are not.** Equities, debt and asset-backed holdings almost
+  always carry a valid ISIN or CUSIP. Loans, 19% of N-PORT holdings, almost never do: 95% carry an
+  "other" identifier instead, of the filer's or a data vendor's choosing. Derivatives mostly carry only
+  the issuer LEI column and an "other" identifier.
+- **Failures are almost all declared absences, not errors.** In N-PORT, 2,195,932 holdings give the
+  issuer's LEI as `N/A`; only 57 give something malformed (10-digit numbers that look like CIKs).
+  609,000 holdings give the CUSIP `000000000`, which passes the check digit and is counted as none.
+- **13F options.** Of the 26,936 13F rows whose CUSIP fails the check digit, 24,578 (91%) are option
+  positions (`PUTCALL` filled), reported with option codes that do not follow the check digit.
+- **Truncated LEIs in N-MFP.** 1,000 N-MFP LEIs are 12 characters long and look like the first 12
+  characters of a real LEI. This census does not check whether they are cut short in the filings or in
+  the data set.
+- **FIGI is still rare in 13F:** 10.4% of rows.
+
+For FIBO, the issuer LEI identifies a legal entity (`cmns-org:LegalEntity`) and the CUSIP, ISIN or FIGI
+an instrument. Both are present for most securities holdings, so a FIBO-typed graph could join these
+holdings across funds and filings by identifier alone. For loans and most derivatives it could not.
+
+### Fields filled
+
+For each data set, the share of its columns that are filled in at least half of the rows, and in none:
+
+| Data set | Tables | Columns | Filled in ≥ 50% of rows | Never filled |
+|---|---:|---:|---:|---:|
+| Forms 3/4/5 | 8 | 143 | 47% | 5% |
+| Form D | 6 | 110 | 65% | 3% |
+| 13F | 7 | 68 | 71% | 0% |
+| N-PORT | 30 | 277 | 72% | 2% |
+| N-CEN | 43 | 448 | 65% | 10% |
+| Regulation A | 15 | 175 | 78% | 3% |
+| Form C | 7 | 87 | 75% | 2% |
+| N-MFP | 21 | 259 | 60% | 24% |
+
+The data sets are narrower than the schemas: N-PORT's has 277 columns where its schema has 1,722 body
+data points. The N-PORT page states that its data set holds only publicly available information; the
+Form D and Forms 3/4/5 pages say theirs do not reflect all available information.
+
+From the sampled submissions (body data points of the schema seen in at least one filing, and in at
+least half):
+
+| Form | Filings | Body data points | Seen | In ≥ 50% of filings | In ≥ 90% |
+|---|---:|---:|---:|---:|---:|
+| 144 | 200 | 47 | 47 | 41 | 32 |
+| Schedules 13D and 13G | 200 | 117 | 115 | 44 | 3 |
+| N-PX | 200 | 74 | 66 | 25 | 16 |
+
+Every element path in the 600 sampled filings is one the stage 2 inventory found in the schema. Schedules
+13D and 13G share a specification but use different items, so few of its data points are in most of the
+sample. The identifiers they rely on are filled: in Schedules 13D and 13G every sampled filing gives
+the issuer's CUSIP, name and class of securities.
+
+| File | Contents |
+|---|---|
+| `results/stage3/identifier-coverage.csv` | Valid, none and invalid counts per identifier, overall and by N-PORT asset category; 13F with and without options |
+| `results/stage3/fill-rates.csv` | Every table and column of the eight data sets: rows, filled, filled share, placeholder rows |
+| `results/stage3/sample-paths.csv` | Every element path in the sampled submissions: filings with it, share, whether the inventory has it |
+| `results/stage3/sample-summary.csv` | Per sampled form: filings, XML documents, paths, inventory leaves seen |
+
+To reproduce stage 3:
+
+```sh
+python3 scripts/stage3Urls.py CACHE/https/www.sec.gov/Archives/edgar/full-index/2026/QTR3/form.idx scripts/urls-stage3.txt
+SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage3.txt --cache CACHE --manifest fetch-manifest-stage3.tsv
+python3 scripts/dataSetFillRates.py results/stage3 DATA_SET_ZIPS...
+python3 scripts/identifierCoverage.py results/stage3/identifier-coverage.csv --nport 2026q3_nport.zip \
+    --f13 01sep2026-30nov2026_form13f.zip --nmfp 20261109-20261207_nmfp.zip
+python3 scripts/sampleFillRates.py fetch-manifest-stage3.tsv results/stage2/elements.csv results/stage3
+```
