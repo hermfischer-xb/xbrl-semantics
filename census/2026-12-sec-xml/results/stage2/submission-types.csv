@@ -1,0 +1,554 @@
+spec,submission_type,from_leaf
+edgar-ane-exception-notice-xml-tech-spec-1-0,ANE EXCEP NOTICE,edgarSubmission/headerData/submissionType
+edgar-ane-exception-notice-xml-tech-spec-1-0,ANE EXCEP NOTICE-W,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1AA,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1AC,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1/A,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1W,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1/A-A,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1/A-T,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1/S-M,edgarSubmission/headerData/submissionType
+edgar-form-1-xml-tech-spec-1-0,1/S-R,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-HR,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-HR/A,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-CTR,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-CTR/A,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-NT,edgarSubmission/headerData/submissionType
+edgar-form-13f-xml-technical-specification-2-0,13F-NT/A,edgarSubmission/headerData/submissionType
+edgar-form-n-mfp3-xml-technical-specification,N-MFP3,edgarSubmission/headerData/submissionType
+edgar-form-n-mfp3-xml-technical-specification,N-MFP3/A,edgarSubmission/headerData/submissionType
+edgar-form-n-port-xml-tech-spec-113,NPORT-P,edgarSubmission/headerData/submissionType
+edgar-form-n-port-xml-tech-spec-113,NPORT-NP,edgarSubmission/headerData/submissionType
+edgar-form-n-port-xml-tech-spec-113,NPORT-P/A,edgarSubmission/headerData/submissionType
+edgar-form-n-port-xml-tech-spec-113,NPORT-NP/A,edgarSubmission/headerData/submissionType
+edgar-form-n-px-ctr-xml-technical-specification-31,N-PX CTR,edgarSubmission/headerData/submissionType
+edgar-form-n-px-ctr-xml-technical-specification-31,N-PX CTR/A,edgarSubmission/headerData/submissionType
+edgar-form-n-px-xml-technical-specification-31,N-PX,edgarSubmission/headerData/submissionType
+edgar-form-n-px-xml-technical-specification-31,N-PX/A,edgarSubmission/headerData/submissionType
+edgar-form-sdr-tech-specs-5,SDR,edgarSubmission/headerData/submissionType
+edgar-form-sdr-tech-specs-5,SDR/A,edgarSubmission/headerData/submissionType
+edgar-form-sdr-tech-specs-5,SDR-A,edgarSubmission/headerData/submissionType
+edgar-form-sdr-tech-specs-5,SDR-W,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-A,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-A/A,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,DOS,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,DOS/A,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-A POS,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-K,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-K/A,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-Z,edgarSubmission/headerData/submissionType
+edgar-reg-tech-specs-111,1-Z/A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-A/A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-BD,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-BD/A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-CCO-RPT,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-CCO-RPT/A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-C,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE/A,edgarSubmission/headerData/submissionType
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-W,edgarSubmission/headerData/submissionType
+edgarlink-online-xml-tech-spec-52,ABS-15G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ABS-15G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10KSB,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10KSB/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-KT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-KT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-Q,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-Q/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-QT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,10-QT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,11-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,11-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,11-KT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,11-KT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-15D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15-15D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-15D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,15F-15D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,18-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-A-W,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-A-W/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-E AD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-E AD/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-E,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-E/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-SA,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-SA/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-U,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-U/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-Z-W,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,1-Z-W/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20-F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20-F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20FR12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20FR12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20FR12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,20FR12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,25,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,25/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,253G1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,253G2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,253G3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,253G4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,2-E,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,2-E/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,305B2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,305B2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17GCS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17GCS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-24B2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-24B2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-33,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-33/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-6B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-6B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-8B25,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-8F-2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-8F-2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-APP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-APP/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40FR12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40FR12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40FR12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40FR12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-OIP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-OIP/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,486APOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,486BPOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,486BXT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,487,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497H2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,6-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,6-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,17AD-27,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,17AD-27/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-A12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-A12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-A12G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-A12G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K12B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K12B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K12G3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K12G3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K15D5,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,8-K15D5/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,APP WD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,APP WD/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ARS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ARS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,AW,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,AW WD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEL AM,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DOSLTR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-10POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3DPOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-7 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-8 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-80POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-9 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-18F1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-18F1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C-2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C-2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3A/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-23C3C/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8B-4/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-U,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-U/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-Q,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 10-Q/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 11-K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 11-K/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 15D2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 15D2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 20-F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT 20-F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS 8C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS AM,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS EX,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS462B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS462C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,RW WD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,RW,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3DPOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-4 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-6,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-6/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-8 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SP 15D2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SP 15D2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SPDSCL,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SUPPL,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,T-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,T-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,T-6,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,T-6/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,UNDER,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,UNDER/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DRS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DRS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-10,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-10/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-10EF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-1MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3ASR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-3MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-4/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-4MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-7,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-7/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-8,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-8/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-80,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-80/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-9,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-9/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-9EF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-14 8C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-14 8C/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-14MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-2MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-2ASR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-2 POSASR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-5,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-5/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POSASR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-11,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-11/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-11MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-1MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-20,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-20/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3ASR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-3MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-4/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-4EF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-4MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-8,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,S-BMEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,485APOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,485BPOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,485BXT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497AD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497J,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497K,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497VPSUB,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEF 14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEF 14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFA14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFA14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFR14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFR14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFM14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFM14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-1A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-1A/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-14,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-14/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-30B-2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-30D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-30D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-4/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-6,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-6/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CSR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CSR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CSRS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CSRS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-Q,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-Q/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-A/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-AT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-AT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-B,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-B/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-BT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NSAR-BT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NCSR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NCSR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NSAR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NSAR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-VP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-VP/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,POS AMI,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PRE 14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PRE 14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-VPFS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-VPFS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PREM14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PREM14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PRER14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PRER14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B4,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B5,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B7,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424B8,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424H,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424H/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,424I,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ABS-EE,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ABS-EE/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-1MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SF-3MEF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,CORRESP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DRSLTR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,MODULE,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SEGMENT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,144,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,144/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SD/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-54A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-54A/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-54C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-54C/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-6F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-6F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-8A/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DSTRBRPT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DSTRBRPT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBS DISPUTE NOTICE,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBS DISPUTE NOTICE/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ANNLRPT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,ANNLRPT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,QRTLYRPT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,QRTLYRPT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SH-ER,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SH-ER/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SH-NT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SH-NT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-NT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-NT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-VR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-VR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-CR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX-CR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PXCON,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PXCON/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PXCONP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PXCONP/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,IRANNOTICE,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DOS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DOS/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SDR-CCO,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SDR-CCO/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-CCO-RPT,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-CCO-RPT/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-UPD,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-CE,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-CE/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-WREG,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-WCLS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-FR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NRSRO-FR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-FIN-QTR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-FIN-QTR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-FIN-REQ,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SBSEF-FIN-REQ/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497VPU,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,497VPI,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-PX/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CR,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-CR/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NCEN,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NT-NCEN/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NPORT-EX,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,NPORT-EX/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-RN,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-RN/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17F1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17F1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17F2,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,40-17F2/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,CB,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,CB/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-6 POS,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-N,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-N/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-X,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-X/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-27D-1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,N-27D-1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14F1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14F1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14N,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14N/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14N-S,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14N-S/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,FWP,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13D,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13D/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13G/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14D9,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 14D9/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC TO-C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC14D9C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC14D9F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC14D9F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC13E4F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC13E4F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC14D1F,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC14D1F/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13E3,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13E3/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC TO-I,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC TO-I/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC TO-T,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC TO-T/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,425,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13E1,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,SC 13E1/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-6,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-6/A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,F-6EF,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFC14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFC14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DEFN14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DFAN14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,DFRN14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PREC14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PREC14C,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PREN14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PRRN14A,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PX14A6G,edgarSubmission/submissionType
+edgarlink-online-xml-tech-spec-52,PX14A6N,edgarSubmission/submissionType
+form-17-h-xml-tech-specs-13,17HACON,edgarSubmission/headerData/submissionType
+form-17-h-xml-tech-specs-13,17HACON/A,edgarSubmission/headerData/submissionType
+form-17-h-xml-tech-specs-13,17HQCON,edgarSubmission/headerData/submissionType
+form-17-h-xml-tech-specs-13,17HQCON/A,edgarSubmission/headerData/submissionType
+form-24f-2-xml-tech-specs-21,24F-2NT,edgarSubmission/headerData/submissionType
+form-24f-2-xml-tech-specs-21,24F-2NT/A,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N/MA,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N/UA,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N/CA,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N/OFA,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N-C,edgarSubmission/headerData/submissionType
+form-ats-n-xml-15,ATS-N-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-U,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-U-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C/A,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C/A-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-AR,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-AR-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-AR/A,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-AR/A-W,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-TR,edgarSubmission/headerData/submissionType
+form-c-xml-tech-specs-8,C-TR-W,edgarSubmission/headerData/submissionType
+form-cf-portal-xml-tech-specs-15,CFPORTAL,edgarSubmission/headerData/submissionType
+form-cf-portal-xml-tech-specs-15,CFPORTAL/A,edgarSubmission/headerData/submissionType
+form-cf-portal-xml-tech-specs-15,CFPORTAL-W,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA-A,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA/A,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA-I,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA-I-A,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA-I/A,edgarSubmission/headerData/submissionType
+form-ma-xml-16,MA-W,edgarSubmission/headerData/submissionType
+form-n-cen-xml-tech-specs-31,N-CEN,edgarSubmission/headerData/submissionType
+form-n-cen-xml-tech-specs-31,N-CEN/A,edgarSubmission/headerData/submissionType
+form-n-cr-xml-tech-specs-1-0,N-CR,edgarSubmission/headerData/submissionType
+form-n-cr-xml-tech-specs-1-0,N-CR/A,edgarSubmission/headerData/submissionType
+form-n-mfp1-xml-tech-specs-1-2,N-MFP1,edgarSubmission/headerData/submissionType
+form-n-mfp1-xml-tech-specs-1-2,N-MFP1/A,edgarSubmission/headerData/submissionType
+form-n-mfp2-xml-tech-specs-24,N-MFP2,edgarSubmission/headerData/submissionType
+form-n-mfp2-xml-tech-specs-24,N-MFP2/A,edgarSubmission/headerData/submissionType
+form-sho-xml-tech-specs-12,SHO,edgarSubmission/headerData/submissionType
+form-sho-xml-tech-specs-12,SHO/A,edgarSubmission/headerData/submissionType
+form-ta-xml-16,TA-1,edgarSubmission/headerData/submissionType
+form-ta-xml-16,TA-1/A,edgarSubmission/headerData/submissionType
+form-ta-xml-16,TA-2,edgarSubmission/headerData/submissionType
+form-ta-xml-16,TA-2/A,edgarSubmission/headerData/submissionType
+form-ta-xml-16,TA-W,edgarSubmission/headerData/submissionType
+form-x-17a-5-xml-tech-specs-10,X-17A-5,edgarSubmission/headerData/submissionType
+form-x-17a-5-xml-tech-specs-10,X-17A-5/A,edgarSubmission/headerData/submissionType
+form144xmltechspec2-0,144,edgarSubmission/headerData/submissionType
+form144xmltechspec2-0,144/A,edgarSubmission/headerData/submissionType
+sbs-dispute-notice-1-0,SBS DISPUTE NOTICE,edgarSubmission/headerData/submissionType
+sbs-dispute-notice-1-0,SBS DISPUTE NOTICE/A,edgarSubmission/headerData/submissionType
+sbsef-tech-spec-1,SBSEF-W,edgarSubmission/headerData/submissionType
+sbsef-tech-spec-1,SBSEF-V,edgarSubmission/headerData/submissionType
+sbsef-tech-spec-1,SBSEF,edgarSubmission/headerData/submissionType
+sbsef-tech-spec-1,SBSEF/A,edgarSubmission/headerData/submissionType
+schedule-13d-13g-tech-specs-23,SCHEDULE 13D,edgarSubmission/headerData/submissionType
+schedule-13d-13g-tech-specs-23,SCHEDULE 13D/A,edgarSubmission/headerData/submissionType
+schedule-13d-13g-tech-specs-23,SCHEDULE 13G,edgarSubmission/headerData/submissionType
+schedule-13d-13g-tech-specs-23,SCHEDULE 13G/A,edgarSubmission/headerData/submissionType

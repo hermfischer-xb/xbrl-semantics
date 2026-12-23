@@ -1,0 +1,34 @@
+spec,submission_types,filings_2024,filings_2025,filings_2026,filings,xbrl_filings,max_distinct_ciks_one_type,types_not_filed
+ownershipxmltechspec-v5-6,3 3/A 4 4/A 5 5/A,195095,186014,198113,579222,0,78535,
+formdxmltechspec-81_d,D D/A,54737,56516,63315,174568,0,97332,
+edgar-form-n-port-xml-tech-spec-113,NPORT-P NPORT-NP NPORT-P/A NPORT-NP/A,51661,52678,52178,156517,0,2164,NPORT-NP NPORT-NP/A
+edgar-form-13f-xml-technical-specification-2-0,13F-HR 13F-HR/A 13F-CTR 13F-CTR/A 13F-NT 13F-NT/A,39529,42614,46813,128956,0,10275,13F-CTR 13F-CTR/A
+form144xmltechspec2-0,144 144/A,38911,34740,36109,109760,0,26283,
+schedule-13d-13g-tech-specs-23,SCHEDULE 13D SCHEDULE 13D/A SCHEDULE 13G SCHEDULE 13G/A,1399,30167,34294,65860,236,9177,
+edgar-form-n-px-xml-technical-specification-31,N-PX N-PX/A,10521,11303,12305,34129,0,12137,
+absxml-31,ABS-EE ABS-EE/A,6357,7210,7465,21032,0,867,
+form-24f-2-xml-tech-specs-21,24F-2NT 24F-2NT/A,5020,5126,5151,15297,0,6695,
+form-c-xml-tech-specs-8,C C-W C-U C-U-W C/A C/A-W C-AR C-AR-W C-AR/A C-AR/A-W C-TR C-TR-W,4663,3885,2943,11491,0,2834,C-AR/A-W
+form-n-cen-xml-tech-specs-31,N-CEN N-CEN/A,3523,3451,3420,10394,0,2920,
+edgar-form-n-mfp3-xml-technical-specification,N-MFP3 N-MFP3/A,2236,3946,3981,10163,0,188,
+form-x-17a-5-xml-tech-specs-10,X-17A-5 X-17A-5/A,3443,3084,3289,9816,0,3483,
+form-ma-xml-16,MA MA-A MA/A MA-I MA-I-A MA-I/A MA-W,2244,2413,1978,6635,0,425,MA-I-A
+edgar-reg-tech-specs-111,1-A 1-A/A DOS DOS/A 1-A POS 1-K 1-K/A 1-Z 1-Z/A,1394,1210,1364,3968,0,563,
+form-25-nse-xml-43,25-NSE 25-NSE/A,852,898,966,2716,0,1977,
+form-n-mfp2-xml-tech-specs-24,N-MFP2 N-MFP2/A,2063,0,0,2063,0,175,
+form-ta-xml-16,TA-1 TA-1/A TA-2 TA-2/A TA-W,504,553,505,1562,0,306,
+edgar-form-1-xml-tech-spec-1-0,1 1AA 1AC 1/A 1W 1/A-A 1/A-T 1/S-M 1/S-R,368,457,523,1348,0,29,1AA 1AC 1W 1/A-A 1/A-T 1/S-M 1/S-R
+form-ats-n-xml-15,ATS-N ATS-N/MA ATS-N/UA ATS-N/CA ATS-N/OFA ATS-N-C ATS-N-W,153,191,214,558,0,27,
+edgar-sbs-entity-forms-xml-tech-spec-2-0,SBSE-A SBSE-A/A SBSE-BD SBSE-BD/A SBSE-CCO-RPT SBSE-CCO-RPT/A SBSE-C SBSE SBSE/A SBSE-W,134,135,130,399,0,38,SBSE-CCO-RPT SBSE-CCO-RPT/A
+form-cf-portal-xml-tech-specs-15,CFPORTAL CFPORTAL/A CFPORTAL-W,75,54,28,157,0,54,
+sbsef-tech-spec-1,SBSEF-W SBSEF-V SBSEF SBSEF/A,17,8,0,25,0,9,SBSEF-V
+form-n-cr-xml-tech-specs-1-0,N-CR N-CR/A,0,2,0,2,0,2,N-CR/A
+edgar-ane-exception-notice-xml-tech-spec-1-0,ANE EXCEP NOTICE ANE EXCEP NOTICE-W,0,0,0,0,0,0,ANE EXCEP NOTICE ANE EXCEP NOTICE-W
+edgar-form-n-px-ctr-xml-technical-specification-31,N-PX CTR N-PX CTR/A,0,0,0,0,0,0,N-PX CTR N-PX CTR/A
+edgar-form-sdr-tech-specs-5,SDR SDR/A SDR-A SDR-W,0,0,0,0,0,0,SDR SDR/A SDR-A SDR-W
+edgarlink-online-xml-tech-spec-52,,0,0,0,0,0,0,
+form-17-h-xml-tech-specs-13,17HACON 17HACON/A 17HQCON 17HQCON/A,0,0,0,0,0,0,17HACON 17HACON/A 17HQCON 17HQCON/A
+form-n-mfp1-xml-tech-specs-1-2,N-MFP1 N-MFP1/A,0,0,0,0,0,0,N-MFP1 N-MFP1/A
+form-sh-er-xml-23,SH-ER SH-ER/A,0,0,0,0,0,0,SH-ER SH-ER/A
+form-sho-xml-tech-specs-12,SHO SHO/A,0,0,0,0,0,0,SHO SHO/A
+sbs-dispute-notice-1-0,SBS DISPUTE NOTICE SBS DISPUTE NOTICE/A,0,0,0,0,0,0,SBS DISPUTE NOTICE SBS DISPUTE NOTICE/A
