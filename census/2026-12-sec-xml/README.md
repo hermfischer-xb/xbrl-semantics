@@ -11,6 +11,25 @@ Stage 1 counts filings by form type from EDGAR's quarterly indexes. Stage 2 inve
 XML technical specifications. Stage 3 measures what filers actually report, from the SEC's structured
 data sets and a sample of 600 filings.
 
+## Findings in brief
+
+- **XML forms are half of EDGAR.** 51.5% of the 2.6 million filings in 2024–2026 are forms with an XML
+  specification, against 17.8% carrying XBRL. Forms 3, 4 and 5 alone (579,222) outnumber all XBRL filings.
+- **The schemas share an envelope but little else.** 29 of 33 specifications use the same common types.
+  The header is mostly submission mechanics, and the cover facts (issuer, address, ticker) sit in each
+  form's body under form-specific names.
+- **They would map to XBRL in three parts:** `dei` for the report and entity, a form-specific taxonomy
+  for the body, and a cube for each repeating table, keyed by row number or by the identifier the row
+  carries. The fee-exhibit taxonomy (`ffd`) is the precedent.
+- **They fit FIBO better than XBRL filings do.** XBRL facts are mostly financial-statement line items,
+  which FIBO does not model. The XML forms record ownership, holdings, offerings, loans and registered
+  intermediaries, which it does.
+- **Securities holdings carry real identifiers.** A valid CUSIP, ISIN, LEI or FIGI is on 99.5% of 13F
+  rows, 98.1% of N-MFP securities and 79.6% of N-PORT holdings (over 99% of equities and debt). So a
+  FIBO-typed graph could join holdings across funds and filings without matching labels.
+- **Loans and most derivatives do not.** Only 6.2% of N-PORT loan holdings carry a standard identifier.
+  Most failures elsewhere are declared absences (`N/A`), not malformed values.
+
 ## Headline
 
 EDGAR filings disseminated 2024-01-01 to 2026-12-21, by distinct accession number:
