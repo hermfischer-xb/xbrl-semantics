@@ -1,0 +1,75 @@
+test,measure,value
+nport,filings in the sample,45
+nport,filings scored,45
+nport,values tested,17978
+nport,values found %,45.3
+nport,values found % in the control,0.2
+nport,median filing found %,83.3
+nport,filings with 90%+ found,14
+nport,filings with under 10% found,7
+nport,portfolio value found %,49.9
+nport,filings scored (matched by table row),38
+nport,values tested (matched by table row),12864
+nport,values found % (matched by table row),59.6
+nport,values found % in the control (matched by table row),0.1
+nport,median filing found % (matched by table row),86.4
+nport,filings with 90%+ found (matched by table row),14
+nport,filings with under 10% found (matched by table row),3
+nport,filings scored (matched by value in dollars),7
+nport,values tested (matched by value in dollars),5114
+nport,values found % (matched by value in dollars),9.4
+nport,values found % in the control (matched by value in dollars),1.2
+nport,median filing found % (matched by value in dollars),8.1
+nport,filings with 90%+ found (matched by value in dollars),0
+nport,filings with under 10% found (matched by value in dollars),4
+ars,filings in the sample,50
+ars,documents with text without Unicode map,8
+ars,"documents with under 2,000 characters of text",1
+ars,filings scored,41
+ars,values tested,34121
+ars,values found %,95.2
+ars,values found % in the control,6.7
+ars,median filing found %,100.0
+ars,filings with 90%+ found,40
+ars,filings with under 10% found,0
+ars,pairs missing (no XBRL zip),0
+ars,filings scored (10-K inside the report),35
+ars,values tested (10-K inside the report),27315
+ars,values found % (10-K inside the report),99.9
+ars,values found % in the control (10-K inside the report),6.6
+ars,median filing found % (10-K inside the report),100.0
+ars,filings with 90%+ found (10-K inside the report),35
+ars,filings with under 10% found (10-K inside the report),0
+ars,filings scored (no 10-K inside the report),6
+ars,values tested (no 10-K inside the report),6806
+ars,values found % (no 10-K inside the report),76.3
+ars,values found % in the control (no 10-K inside the report),7.2
+ars,median filing found % (no 10-K inside the report),99.9
+ars,filings with 90%+ found (no 10-K inside the report),5
+ars,filings with under 10% found (no 10-K inside the report),0
+497k,filings in the sample,50
+497k,"documents with under 2,000 characters of text",4
+497k,filings scored,43
+497k,values tested,1714
+497k,values found %,52.3
+497k,values found % in the control,2.1
+497k,median filing found %,73.1
+497k,filings with 90%+ found,10
+497k,filings with under 10% found,11
+497k,supplements among the 497Ks,12
+497k,filings scored (summary prospectuses),36
+497k,values tested (summary prospectuses),1459
+497k,values found % (summary prospectuses),61.5
+497k,values found % in the control (summary prospectuses),2.5
+497k,median filing found % (summary prospectuses),80.0
+497k,filings with 90%+ found (summary prospectuses),10
+497k,filings with under 10% found (summary prospectuses),4
+497k,filings scored (supplements),7
+497k,values tested (supplements),255
+497k,values found % (supplements),0.0
+497k,values found % in the control (supplements),0.0
+497k,median filing found % (supplements),0.0
+497k,filings with 90%+ found (supplements),0
+497k,filings with under 10% found (supplements),7
+497k,497Ks with no candidate 485BPOS naming their classes,3
+497k,497Ks paired with the latest candidate,29

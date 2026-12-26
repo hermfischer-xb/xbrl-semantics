@@ -11,7 +11,8 @@ Stage 1 counts filings by form type from EDGAR's quarterly indexes. Stage 2 inve
 XML technical specifications. Stage 3 measures what filers actually report, from the SEC's structured
 data sets and a sample of 600 filings. Stage 4 lists the documents that travel with 14,488 sampled
 filings, and counts the filings that carry neither XML nor XBRL though their form has a published
-structure.
+structure. Stage 5 tests whether three kinds of those documents repeat structured data filed for the
+same fund or company.
 
 ## Findings in brief
 
@@ -38,6 +39,13 @@ structure.
 - **A fifth of EDGAR is untagged but has a structure to tag against.** 576,199 filings (22.0%) carry
   neither XML nor XBRL, though their form, an older version of it, or a related form has a taxonomy or
   XML specification. 95% of them are HTML and 2.4% PDF (ARS and CERT).
+- **The documents repeat the structured data, so it can label them.** Annual reports to shareholders
+  contain 95.2% of the numbers in the same company's 10-K XBRL. N-PORT schedules hold a median 86% of
+  the fund's XML holdings, row by row. Summary prospectuses repeat 61.5% of their fund's prospectus
+  XBRL. Chance matches run 0.1–6.7%.
+- **One annual report in six cannot be read as text.** 8 of 50 sampled annual-report PDFs embed fonts
+  with no Unicode map, so text extraction garbles them and loses the digits. 7 of the 8 came through
+  one filing agent.
 
 ## Headline
 
@@ -338,7 +346,7 @@ The fee-exhibit drop matches the phase-in of Inline XBRL for fee exhibits. Many 
 first group owe nothing in XBRL: a 424B2 pricing supplement with no fee table, for instance.
 
 This stage counts documents and formats. It does not test whether a document's values can be matched
-to XML or XBRL data; that needs the documents themselves.
+to XML or XBRL data; stage 5 does that for three kinds of document.
 
 | File | Contents |
 |---|---|
@@ -359,4 +367,77 @@ python3 scripts/stage4Urls.py CACHE/https/www.sec.gov/Archives/edgar/full-index 
     scripts/form-structure.csv scripts/urls-stage4.txt results/stage4/sample.csv
 SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage4.txt --cache CACHE --manifest fetch-manifest-stage4.tsv
 python3 scripts/filingDocuments.py results/stage4/sample.csv CACHE results/stage4
+```
+
+## Stage 5: do the documents repeat the data?
+
+Stage 5 takes three kinds of document from the stage 4 sample and looks for their numbers in
+structured data filed for the same fund or company:
+
+| Test | Document | Data it should repeat | Filings |
+|---|---|---|---:|
+| N-PORT | NPORT-EX schedule of investments (HTML) | The holdings in the same filing's N-PORT XML | 45 |
+| Annual report | ARS (PDF) | The facts of the same company's 10-K Inline XBRL, filed a median 42 days earlier | 50 |
+| Summary prospectus | 497K (HTML) | The `rr` or `oef` facts of the fund's 485BPOS that name the 497K's share classes | 50 |
+
+The N-PORT test uses every sampled N-PORT-P filing with a schedule. The other two draw 50 of the 100
+stage 4 filings at random. A trust often files a separate 485BPOS for each fund, so each 497K is paired
+with the latest 485BPOS in the 400 days before it whose XBRL names one of its classes or series. That
+is the latest one for 29 of the 50.
+
+Numbers are compared as text, the way each document displays them: "1,234", "0.450" and "0.45%" become
+1234, 0.45 and 0.45. Only numbers with at least three significant digits are tested; shorter ones
+match by chance too often. A holding counts as found when one table row of the schedule holds its
+value (in dollars or thousands) and also its balance or the first word of its name. A 10-K or 485BPOS
+fact counts as found when the number the 10-K or 485BPOS displays appears in the document. To measure
+chance matches, each document is also tested against the next sampled filing's data (the control).
+
+| Test | Filings scored | Values tested | Found | Found by chance | Median filing |
+|---|---:|---:|---:|---:|---:|
+| N-PORT schedules laid out as tables | 38 | 12,864 | 59.6% | 0.1% | 86.4% |
+| Annual reports | 41 | 34,121 | 95.2% | 6.7% | 100% |
+| Summary prospectuses | 36 | 1,459 | 61.5% | 2.5% | 80.0% |
+
+- **Most annual reports contain the 10-K.** 35 of the 41 readable reports include the 10-K itself, and
+  99.9% of its facts are found. In the other 6, 76.3% are found, a median of 99.9%: the report repeats
+  the financial statements.
+- **One annual report in six cannot be read as text.** 8 of the 50 PDFs embed fonts that have no
+  ToUnicode map, no `cmap` table and no glyph names. Text extraction returns a letter substitution and
+  turns the digits into control characters, so the numbers can be read only from the rendered page.
+  7 of the 8 came through one filing agent. One more PDF is a scan with no text layer.
+- **N-PORT schedules repeat the XML row by row.** The median schedule holds 86.4% of the fund's
+  holdings, and 14 of 38 hold 90% or more. Three large funds pull the pooled share down to 59.6%: 650 to
+  3,000 holdings each, 15–33% found.
+- **Seven N-PORT schedules have no table rows.** They are laid out as positioned text, so values cannot
+  be paired with names or balances. Values in dollars alone find 9.4% of their holdings (1.2% by
+  chance).
+- **Summary prospectuses repeat the fee table and returns but not the bar chart as text.** By kind of
+  fact: fee table 82.8%, expense example 74.8%, average annual returns 81.3%, year-by-year returns
+  22.4%. Nearly all of these filings also carry a chart image, which a text test cannot read. Many fee
+  percentages, like 0.45, have fewer than three significant digits and are not tested.
+- **A quarter of the 497Ks are supplements.** 12 of the 50 are headed as supplements (cap ranges,
+  adviser changes, fund lists) and repeat no prospectus data. One other 497K has under 2,000
+  characters of text and is not scored.
+
+A found number shows the value appears in the document, not where. Finding its place, the step a
+tagger takes, would follow the same pairing: in N-PORT the matching table row already gives it.
+
+| File | Contents |
+|---|---|
+| `results/stage5/sample.csv` | The filings tested: document files, the paired filing, days apart, 485BPOS candidates |
+| `results/stage5/per-filing.csv` | One row per filing: text status, values tested and found, the control, the pair used |
+| `results/stage5/summary.csv` | Per test: the shares above, split by method, 10-K inside the report and supplement |
+| `results/stage5/497k-by-kind.csv` | 497K values tested and found by kind of fact |
+| `scripts/urls-stage5.txt` | The documents and paired XBRL zips fetched |
+| `scripts/urls-stage5-candidates.txt` | The other candidate 485BPOS zips |
+
+Three paired zips return 404 at SEC; those 497Ks use their next candidate. `valueOverlap.py` needs
+`lxml` and poppler's `pdftotext`. To reproduce stage 5:
+
+```sh
+python3 scripts/stage5Urls.py results/stage4 CACHE/https/www.sec.gov/Archives/edgar/full-index \
+    scripts/urls-stage5.txt results/stage5/sample.csv --candidates scripts/urls-stage5-candidates.txt
+SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage5.txt --cache CACHE --manifest fetch-manifest-stage5.tsv
+SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage5-candidates.txt --cache CACHE --manifest fetch-manifest-stage5-candidates.tsv
+python3 scripts/valueOverlap.py results/stage5/sample.csv results/stage4 CACHE results/stage5
 ```
