@@ -4,6 +4,7 @@ which documents travel with each filing.
 
   stage4Urls.py FULL_INDEX_DIR VOLUME_BY_SPEC FORM_STRUCTURE OUT_URLS OUT_SAMPLE
                 [--per-form 100] [--min-filings 50] [--seed 20261225] [--years 2024 2025 2026]
+                [--forms FORM=COUNT ...]
 
 Two groups are sampled, from every filing in the years given:
   xml       each submission type of an XML technical specification (stage 2 volume-by-spec.csv)
@@ -11,7 +12,8 @@ Two groups are sampled, from every filing in the years given:
             only from its filings that are not in xbrl.idx
 Each form type is seeded on its own. Form types with fewer than --min-filings filings in the group are left out. The filing-index page
 (edgar/data/<cik>/<accession without dashes>/<accession>-index.htm) lists each document of the filing
-with its type, description, file name and size.
+with its type, description, file name and size. With --forms, only the form types named are sampled,
+each with its own count; stage 5b uses this with a new seed for a larger sample of three form types.
 """
 import argparse, csv, os, random, sys
 
@@ -32,7 +34,9 @@ def main():
     ap.add_argument("--min-filings", type=int, default=50)
     ap.add_argument("--seed", type=int, default=20261225)
     ap.add_argument("--years", nargs="+", default=["2024", "2025", "2026"])
+    ap.add_argument("--forms", nargs="+", default=[], help="FORM=COUNT: sample only these form types")
     a = ap.parse_args()
+    counts = dict((f.rsplit("=", 1)[0], int(f.rsplit("=", 1)[1])) for f in a.forms)
 
     specTypes = [" " + r["submission_types"] + " " for r in csv.DictReader(open(a.volumeBySpec))]
     tier = {r["form"]: r["tier"] for r in csv.DictReader(open(a.formStructure))}
@@ -67,14 +71,16 @@ def main():
     with open(a.outUrls, "w") as fu, open(a.outSample, "w", newline="") as fs:
         w = csv.writer(fs)
         w.writerow(["group", "form", "population", "accession", "cik", "date", "url"])
-        fu.write(f"# Stage 4: filing-index pages, {a.per_form} per form type, seed {a.seed}\n")
+        per = ", ".join(a.forms) if counts else f"{a.per_form} per form type"
+        fu.write(f"# Stage 4: filing-index pages, {per}, seed {a.seed}\n")
         for group in ("xml", "untagged"):
             for form in sorted(pop[group]):
                 accs = pop[group][form]
-                if len(accs) < a.min_filings:
+                if len(accs) < a.min_filings or (counts and form not in counts):
                     continue
+                n = counts.get(form, a.per_form)
                 rng = random.Random(f"{a.seed}:{group}:{form}")  # per form, so adding a form changes no other sample
-                pick = sorted(rng.sample(sorted(accs), min(a.per_form, len(accs))))
+                pick = sorted(rng.sample(sorted(accs), min(n, len(accs))))
                 fu.write(f"\n# {group}: {form}, {len(pick)} of {len(accs)}\n")
                 for acc in pick:
                     cik, date = accs[acc]
@@ -82,8 +88,10 @@ def main():
                     fu.write(url + "\n")
                     w.writerow([group, form, len(accs), acc, cik, date, url])
     for group in pop:
-        kept = {f: len(v) for f, v in pop[group].items() if len(v) >= a.min_filings}
-        print(group, len(kept), "form types,", sum(min(a.per_form, n) for n in kept.values()), "pages")
+        kept = {f: len(v) for f, v in pop[group].items()
+                if len(v) >= a.min_filings and (not counts or f in counts)}
+        print(group, len(kept), "form types,",
+              sum(min(counts.get(f, a.per_form), n) for f, n in kept.items()), "pages")
 
 
 if __name__ == "__main__":

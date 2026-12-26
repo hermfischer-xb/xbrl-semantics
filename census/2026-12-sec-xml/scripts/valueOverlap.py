@@ -2,6 +2,7 @@
 """Stage 5: test whether the numbers in documents filed beside structured data can be found in that data.
 
   valueOverlap.py STAGE5_SAMPLE STAGE4_DIR CACHE OUT_DIR [--index-cache DIR] [--pdftotext pdftotext]
+                  [--fonts DIR ...]
 
 STAGE5_SAMPLE is stage5Urls.py's sample.csv; STAGE4_DIR holds stage 4's sample.csv (for the 497K filing-index
 pages, which list the series and classes a 497K covers) and documents.csv (for the chart images). CACHE is the folder fetchList.py wrote, holding
@@ -24,15 +25,20 @@ To measure chance matches, every test is run a second time with each document se
 filing's data in the same test (the control).
 PDFs are read with poppler's pdftotext. A document with under 2,000 characters of text is not scored (a
 scanned PDF or a short notice). Nor is one whose text is over 2% control characters: its fonts have no
-Unicode map, so the text does not decode.
+Unicode map, so the text does not decode. With --fonts, such a PDF is first given rebuilt Unicode maps
+by glyphRemap.py, matching its glyph outlines against the installed fonts in those folders, and is
+scored if its text then decodes; per-filing.csv then also gives the status and facts found before the
+repair and the glyphs matched.
 
 Writes per-filing.csv (one row per filing, with the control), summary.csv (one row per test and
 measure) and 497k-by-kind.csv (fee table, expense example, returns ...).
 """
-import argparse, csv, os, re, statistics, subprocess, zipfile
+import argparse, csv, os, re, statistics, subprocess, sys, tempfile, zipfile
 from collections import Counter, defaultdict
 
 from lxml import etree, html
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # for glyphRemap.py
 
 NUMBER = re.compile(r"(?<![\d.])(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?")
 IX = "http://www.xbrl.org/2013/inlineXBRL"
@@ -91,16 +97,26 @@ def readPdf(path, pdftotext):
     return out.stdout.decode("utf-8", "replace")
 
 
-def readDocuments(paths, pdftotext):
-    texts, rows = [], []
+def readDocuments(paths, pdftotext, references=None):
+    """(text, table rows, repair): repair is None, or the text before glyphRemap.py rebuilt the
+    Unicode maps of a PDF that has none, with the glyphs matched."""
+    texts, rows, repair = [], [], None
     for p in paths:
         if p.lower().endswith(".pdf"):
-            texts.append(readPdf(p, pdftotext))
+            text = readPdf(p, pdftotext)
+            if references and textStatus(text) == "text without Unicode map":
+                from glyphRemap import repair as rebuildMaps
+                with tempfile.TemporaryDirectory() as tmp:
+                    fixed = os.path.join(tmp, "repaired.pdf")
+                    fonts = rebuildMaps(p, fixed, references)
+                    repair = {"before": text, "fonts": fonts}
+                    text = readPdf(fixed, pdftotext)
+            texts.append(text)
         else:
             t, r = readHtml(p)
             texts.append(t)
             rows += r
-    return "\n".join(texts), rows
+    return "\n".join(texts), rows, repair
 
 
 def textStatus(text):
@@ -210,7 +226,12 @@ def main():
     ap.add_argument("outDir")
     ap.add_argument("--index-cache", help="folder holding the stage 4 index pages, if not CACHE")
     ap.add_argument("--pdftotext", default="pdftotext")
+    ap.add_argument("--fonts", nargs="+", help="repair PDFs with no Unicode map against the fonts in these folders")
     a = ap.parse_args()
+    references = None
+    if a.fonts:  # glyphRemap.py needs fontTools and pypdf, so it is imported only when asked for
+        from glyphRemap import References
+        references = References(a.fonts)
     os.makedirs(a.outDir, exist_ok=True)
 
     indexUrl = {r["accession"]: r["url"] for r in csv.DictReader(open(os.path.join(a.stage4, "sample.csv")))}
@@ -222,7 +243,7 @@ def main():
 
     out, kinds = [], Counter()
     for test, group in byTest.items():
-        docs, data, info = [], [], []
+        docs, data, info, repairs = [], [], [], []
         for r in group:
             folder = indexUrl[r["accession"]].rsplit("/", 1)[0]
             paths = [cachePath(a.cache, f"{folder}/{f}") for f in r["files"].split()]
@@ -248,7 +269,8 @@ def main():
                         chosen, extra["pair_used"], extra["pair_rank"] = mine, pa, rank
                         break
                 data.append(chosen)
-            text, rows = readDocuments(paths, a.pdftotext)
+            text, rows, repair = readDocuments(paths, a.pdftotext, references)
+            repairs.append(repair)
             rowIndex = defaultdict(list)
             for j, (rt, _) in enumerate(rows):
                 for t in rt:
@@ -270,6 +292,15 @@ def main():
                 head = text[:20000].upper()
                 row["contains_10k"] = int("FORM 10-K" in head and "SECURITIES AND EXCHANGE COMMISSION" in head)
             row.update(info[i])
+            if repairs[i]:
+                before = repairs[i]["before"]
+                fonts = [f for f in repairs[i]["fonts"] if f["drawn"]]
+                row["text_status_before_repair"] = textStatus(before)
+                row["fonts_repaired"] = sum(f["matched"] > 0 for f in fonts)
+                row["glyphs_drawn"] = sum(f["drawn"] for f in fonts)
+                row["glyphs_matched"] = sum(f["matched"] for f in fonts)
+                if data[i] is not None:
+                    row["found_before_repair"] = score(test, data[i], (before, tokens(before), [], {}))[1]
             for prefix, d in (("", data[i]), ("control_", data[(i + 1) % n])):
                 if d is None:
                     continue

@@ -43,9 +43,12 @@ same fund or company.
   contain 95.2% of the numbers in the same company's 10-K XBRL. N-PORT schedules hold a median 86% of
   the fund's XML holdings, row by row. Summary prospectuses repeat 61.5% of their fund's prospectus
   XBRL. Chance matches run 0.1–6.7%.
-- **One annual report in six cannot be read as text.** 8 of 50 sampled annual-report PDFs embed fonts
-  with no Unicode map, so text extraction garbles them and loses the digits. 7 of the 8 came through
-  one filing agent.
+- **About one annual report in eleven needs its fonts repaired before it can be read as text.** 8 of
+  50 sampled annual-report PDFs embed fonts with no Unicode map, so text extraction garbles them and
+  loses the digits. Matching their glyph outlines against installed fonts rebuilds the map for 7 of
+  the 8, which then hold 99.9–100% of their 10-K's facts. 7 of the 8 came through one filing agent,
+  which filed 13 of the 50 but 12.1% of all annual reports; weighted by its share, about 9% need the
+  repair, and about 3% (one with Type 3 fonts, one scan) still need OCR.
 
 ## Headline
 
@@ -401,10 +404,14 @@ chance matches, each document is also tested against the next sampled filing's d
 - **Most annual reports contain the 10-K.** 35 of the 41 readable reports include the 10-K itself, and
   99.9% of its facts are found. In the other 6, 76.3% are found, a median of 99.9%: the report repeats
   the financial statements.
-- **One annual report in six cannot be read as text.** 8 of the 50 PDFs embed fonts that have no
-  ToUnicode map, no `cmap` table and no glyph names. Text extraction returns a letter substitution and
-  turns the digits into control characters, so the numbers can be read only from the rendered page.
-  7 of the 8 came through one filing agent. One more PDF is a scan with no text layer.
+- **About one annual report in eleven cannot be read as text until its fonts are repaired.** 8 of
+  the 50 PDFs embed fonts that have no ToUnicode map, no `cmap` table and no glyph names. Text
+  extraction returns a letter substitution and turns the digits into control characters. 7 of the 8
+  came through one filing agent: 7 of its 13 sampled reports, against 1 of the other 37. That agent
+  filed 1,136 of the 9,401 annual reports in 2024–2026 (12.1%) but a quarter of the sample, so the
+  raw 8 in 50 overstates the rate; weighted by its share, about 9% of annual reports (8.9%) have such
+  fonts. With so few filings in each group, the estimate is rough. The fonts can be repaired: see
+  below. One more PDF is a scan with no text layer.
 - **N-PORT schedules repeat the XML row by row.** The median schedule holds 86.4% of the fund's
   holdings, and 14 of 38 hold 90% or more. Three large funds pull the pooled share down to 59.6%: 650 to
   3,000 holdings each, 15–33% found.
@@ -419,6 +426,32 @@ chance matches, each document is also tested against the next sampled filing's d
   adviser changes, fund lists) and repeat no prospectus data. One other 497K has under 2,000
   characters of text and is not scored.
 
+### Repairing fonts with no Unicode map
+
+The fonts in those PDFs are common ones (Calibri, Times New Roman, Montserrat and others), embedded
+with glyph numbers only. A subset keeps each glyph's outline as it is in the original font, so
+`glyphRemap.py` hashes every drawn glyph and looks it up among the glyphs of the fonts installed on
+the machine, whose own `cmap` gives the character. The rebuilt maps go into a copy of the PDF as
+ToUnicode streams. No OCR is involved and no font is copied: installed fonts are read only to compute
+the match. `valueOverlap.py --fonts DIR ...` repairs each PDF that does not decode before scoring it.
+
+| Annual report | Glyphs matched | 10-K facts found before | After |
+|---|---:|---:|---:|
+| 6 from the one filing agent, TrueType fonts | 90.2–100% of each | 0.8–15.9% | 99.9–100% |
+| 1 from another filer, TrueType fonts | 308 of 309 | 0.5% | 100% |
+| 1 from the agent, Type 3 fonts | none | 4.7% | not repaired |
+
+With the repair, 48 annual reports are scored and 96.0% of their values are found (6.3% by chance);
+the 41 above were 95.2%. Matching is exact, so the reference font has to be the same version as the
+embedded one: the PDF with Montserrat 8.0 headings matched 701 of 777 glyphs against Montserrat 9.0,
+and every 10-K fact was still found. The fonts used were Calibri 6.20 (from Microsoft Office), Times New Roman 5.01,
+Arial Unicode and Wingdings (macOS), Montserrat 9.000, Titillium Web 1.002 and Quivira 4.1 (free
+fonts). The one report left was printed through a PostScript driver that turned its fonts into Type
+3 procedures, which have no outlines to match; it, like the scan, needs OCR, or the paired 10-K's
+values as a key to its ten digit glyphs. Weighted by the agent's share, about 3% of annual reports
+are in that position. The fix belongs at the source: PDF/UA requires every character to map to
+Unicode.
+
 A found number shows the value appears in the document, not where. Finding its place, the step a
 tagger takes, would follow the same pairing: in N-PORT the matching table row already gives it.
 
@@ -428,11 +461,13 @@ tagger takes, would follow the same pairing: in N-PORT the matching table row al
 | `results/stage5/per-filing.csv` | One row per filing: text status, values tested and found, the control, the pair used |
 | `results/stage5/summary.csv` | Per test: the shares above, split by method, 10-K inside the report and supplement |
 | `results/stage5/497k-by-kind.csv` | 497K values tested and found by kind of fact |
+| `results/stage5/fonts/` | The same three files with `--fonts`: repaired PDFs scored, with status, glyphs matched and facts found before the repair |
 | `scripts/urls-stage5.txt` | The documents and paired XBRL zips fetched |
 | `scripts/urls-stage5-candidates.txt` | The other candidate 485BPOS zips |
 
 Three paired zips return 404 at SEC; those 497Ks use their next candidate. `valueOverlap.py` needs
-`lxml` and poppler's `pdftotext`. To reproduce stage 5:
+`lxml` and poppler's `pdftotext`; `glyphRemap.py` (and `--fonts`) also needs `fonttools` and `pypdf`.
+To reproduce stage 5:
 
 ```sh
 python3 scripts/stage5Urls.py results/stage4 CACHE/https/www.sec.gov/Archives/edgar/full-index \
@@ -440,4 +475,6 @@ python3 scripts/stage5Urls.py results/stage4 CACHE/https/www.sec.gov/Archives/ed
 SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage5.txt --cache CACHE --manifest fetch-manifest-stage5.tsv
 SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage5-candidates.txt --cache CACHE --manifest fetch-manifest-stage5-candidates.tsv
 python3 scripts/valueOverlap.py results/stage5/sample.csv results/stage4 CACHE results/stage5
+python3 scripts/valueOverlap.py results/stage5/sample.csv results/stage4 CACHE results/stage5/fonts \
+    --fonts ~/Library/Fonts /System/Library/Fonts/Supplemental FOLDER_WITH_CALIBRI
 ```
