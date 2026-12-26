@@ -9,7 +9,9 @@ modelled with XBRL taxonomies and related to FIBO. It complements the
 
 Stage 1 counts filings by form type from EDGAR's quarterly indexes. Stage 2 inventories the 33 current
 XML technical specifications. Stage 3 measures what filers actually report, from the SEC's structured
-data sets and a sample of 600 filings.
+data sets and a sample of 600 filings. Stage 4 lists the documents that travel with 14,488 sampled
+filings, and counts the filings that carry neither XML nor XBRL though their form has a published
+structure.
 
 ## Findings in brief
 
@@ -29,6 +31,13 @@ data sets and a sample of 600 filings.
   FIBO-typed graph could join holdings across funds and filings without matching labels.
 - **Loans and most derivatives do not.** Only 6.2% of N-PORT loan holdings carry a standard identifier.
   Most failures elsewhere are declared absences (`N/A`), not malformed values.
+- **Few XML filings come with a report to tag.** 84.6% carry only the XML. About 90,000 (6.7%) carry
+  financial statements or holdings beside it:
+  - the N-PORT schedule of investments, which lists the same holdings as the XML;
+  - financial statements in Form C, X-17A-5 and Regulation A filings, which their XML does not cover.
+- **A fifth of EDGAR is untagged but has a structure to tag against.** 576,199 filings (22.0%) carry
+  neither XML nor XBRL, though their form, an older version of it, or a related form has a taxonomy or
+  XML specification. 95% of them are HTML and 2.4% PDF (ARS and CERT).
 
 ## Headline
 
@@ -259,4 +268,95 @@ python3 scripts/dataSetFillRates.py results/stage3 DATA_SET_ZIPS...
 python3 scripts/identifierCoverage.py results/stage3/identifier-coverage.csv --nport 2026q3_nport.zip \
     --f13 01sep2026-30nov2026_form13f.zip --nmfp 20261109-20261207_nmfp.zip
 python3 scripts/sampleFillRates.py fetch-manifest-stage3.tsv results/stage2/elements.csv results/stage3
+```
+
+## Stage 4: documents that travel with the filings
+
+Stage 4 asks two questions:
+- Do XML filings come with HTML or PDF reports that could be tagged and tied to the XML data?
+- How many filings carry no XML and no XBRL at all, though their form has a published structure?
+
+The answers come from EDGAR filing-index pages, which list every document of a filing with its type
+and size. The sample is 100 random filings per form type from 2024–2026, one seed per form type, from
+two groups:
+- **XML forms:** 63 submission types of the XML specifications.
+- **Untagged:** 84 form types filed without XML or XBRL whose form has a related structure.
+
+Form types with fewer than 50 filings were left out. 14,488 of the 14,492 pages fetched parse. Shares
+below are weighted by each form type's filings.
+
+### XML filings and their readable documents
+
+84.6% of XML-form filings carry no document a person reads, only the XML, which SEC renders. The ones
+that do fall into a few kinds:
+
+| Readable document beside the XML | Filings | Share | Forms | Format |
+|---|---:|---:|---|---|
+| Schedule of portfolio investments (NPORT-EX) | 70,774 | 5.3% | NPORT-P: 45% of filings | HTML, median 2 MB |
+| Offering statement or annual report with financial statements | 8,750 | 0.6% | C, C/A, C-AR, C-TR | PDF in 94–99% |
+| Audited financial statements | 7,444 | 0.6% | X-17A-5: 75%; the other 25% are paper | PDF |
+| Offering circular or annual report (Parts II and III) | 3,514 | 0.3% | 1-A, 1-A/A, 1-A POS, DOS/A, 1-K: all | HTML, median 0.3–1.4 MB |
+| Other exhibits | 60,679 | 4.5% | ABS-EE cover, 13D/G exhibits, N-CEN control report | HTML or text, small |
+| Power of attorney only | 55,632 | 4.1% | Forms 3 and 4 | HTML or text |
+| None | 1,139,453 | 84.6% | 4, D, 144, 13F, N-MFP, N-PX, 24F-2, MA, TA | |
+
+- **The N-PORT schedule is the strongest case for relating a report to XML.** The HTML schedule
+  attached to about half of N-PORT filings lists the same holdings the XML reports. About half
+  matches the rule that the schedule is attached for the first and third fiscal quarters only.
+- **Financial statements are outside the XML.** In Regulation A, Form C and X-17A-5 the statements
+  are in the HTML or PDF. Their XML covers the offering or the filer, not the statements, and nothing
+  tags them today. `us-gaap` would cover them.
+- **ABS-EE's readable report is filed separately.** The asset-level XML goes with a 10-D, whose
+  EX-99.1 distribution report is in 95% of sampled 10-D filings.
+
+### Filings with no XML and no XBRL
+
+804,598 filings in 2024–2026 (30.7%) have neither. `scripts/form-structure.csv` groups each form type
+by the structure that exists for it. The grouping is made by hand.
+
+| Structure for the form | Form types | Filings | Share of all filings |
+|---|---:|---:|---:|
+| Other filings of the form carry XBRL | 60 | 396,070 | 15.1% |
+| Older version of a form now filed as XML (SC 13D and 13G) | 4 | 36,383 | 1.4% |
+| Content covered by a taxonomy or XML specification used by a related form | 20 | 143,746 | 5.5% |
+| No published structure (letters, SEC notices, soliciting material) | 45 | 215,263 | 8.2% |
+| Not classified | 208 | 13,136 | 0.5% |
+
+The first three groups are 576,199 filings. In the sample:
+- 95.1% have an HTML primary document, 2.5% plain text and 2.4% PDF.
+- The plain-text ones are legacy SC 13G and 13G/A, 37% and 44% of those forms.
+- The PDF ones are ARS and CERT, PDF in 99% and 100% of filings.
+
+| Group | Largest form types | What the sample shows |
+|---|---|---|
+| Other filings carry XBRL | 424B2 187k, 6-K 80k, 497 25k, 424B3 22k | Fee-paying forms: 45% of untagged filings before July 2025 carry an HTML fee exhibit, 7% from July 2025 |
+| | 10-K 2.6k | 95% carry servicer compliance exhibits (EX-33, 34, 35): asset-backed issuers |
+| Now filed as XML | SC 13G/A 23k, SC 13G 8k | Plain text in 37–44% |
+| Related form's structure | 497K 63k (`rr`), 10-D 29k (ABS-EE), ARS 9.4k (`us-gaap`), 497VPU 8.6k (`vip`) | 497K HTML, median 94 KB; ARS PDF, median 4.2 MB |
+
+The fee-exhibit drop matches the phase-in of Inline XBRL for fee exhibits. Many untagged filings in the
+first group owe nothing in XBRL: a 424B2 pricing supplement with no fee table, for instance.
+
+This stage counts documents and formats. It does not test whether a document's values can be matched
+to XML or XBRL data; that needs the documents themselves.
+
+| File | Contents |
+|---|---|
+| `scripts/form-structure.csv` | Hand-made grouping of form types: tier, taxonomy or specification, note |
+| `results/stage4/untagged-by-form.csv` | Every form type with untagged filings: tier, structure, untagged, filings, XBRL share |
+| `results/stage4/untagged-by-tier.csv` | The groups above, with shares of untagged and of all filings |
+| `results/stage4/sample.csv` | The sampled filings: group, form, population, accession, CIK, date, index-page URL |
+| `results/stage4/documents.csv` | Every document of the sampled filings: type, format, size, file name, description |
+| `results/stage4/filings.csv` | One row per sampled filing: primary format and counts of documents by format |
+| `results/stage4/documents-summary.csv` | Per group and form type: shares with HTML, PDF and text, primary formats, median size, top types |
+
+To reproduce stage 4:
+
+```sh
+python3 scripts/untaggedCensus.py results/stage1/by-form-type.csv results/stage2/volume-by-spec.csv \
+    scripts/form-structure.csv results/stage4
+python3 scripts/stage4Urls.py CACHE/https/www.sec.gov/Archives/edgar/full-index results/stage2/volume-by-spec.csv \
+    scripts/form-structure.csv scripts/urls-stage4.txt results/stage4/sample.csv
+SEC_UA="Your Name you@example.com" python3 scripts/fetchList.py scripts/urls-stage4.txt --cache CACHE --manifest fetch-manifest-stage4.tsv
+python3 scripts/filingDocuments.py results/stage4/sample.csv CACHE results/stage4
 ```

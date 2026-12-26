@@ -1,0 +1,130 @@
+form,tier,structure,note
+424B2,xbrl-form,ffd,fee exhibit when the prospectus pays fees
+424B3,xbrl-form,ffd cef,fee exhibit; cef for closed-end funds
+424B4,xbrl-form,ffd cef,fee exhibit; cef for closed-end funds
+424B5,xbrl-form,ffd cef,fee exhibit; cef for closed-end funds
+424B7,xbrl-form,ffd,fee exhibit
+424H,xbrl-form,ffd,fee exhibit
+487,xbrl-form,ffd,fee exhibit
+S-1,xbrl-form,ffd us-gaap dei,fee exhibit; financial statements
+S-1/A,xbrl-form,ffd us-gaap dei,fee exhibit; financial statements
+S-3,xbrl-form,ffd,fee exhibit
+S-3/A,xbrl-form,ffd,fee exhibit
+S-3ASR,xbrl-form,ffd,fee exhibit
+S-4/A,xbrl-form,ffd us-gaap,fee exhibit; financial statements
+S-6,xbrl-form,ffd,fee exhibit
+S-6/A,xbrl-form,ffd,fee exhibit
+S-8,xbrl-form,ffd,fee exhibit
+F-1,xbrl-form,ffd ifrs-full us-gaap,fee exhibit; financial statements
+F-1/A,xbrl-form,ffd ifrs-full us-gaap,fee exhibit; financial statements
+F-3,xbrl-form,ffd,fee exhibit
+F-3/A,xbrl-form,ffd,fee exhibit
+F-4/A,xbrl-form,ffd ifrs-full us-gaap,fee exhibit; financial statements
+POS AM,xbrl-form,ffd us-gaap,fee exhibit; financial statements
+POS EX,xbrl-form,ffd,fee exhibit
+POSASR,xbrl-form,ffd,fee exhibit
+POS AMI,xbrl-form,cef oef,investment company post-effective amendment
+DRS,xbrl-form,ffd us-gaap ifrs-full,draft registration statement released after review
+DRS/A,xbrl-form,ffd us-gaap ifrs-full,draft registration statement released after review
+10-12G/A,xbrl-form,us-gaap dei,registration of a class of securities with financial statements
+SC TO-I,xbrl-form,ffd,fee exhibit
+SC TO-I/A,xbrl-form,ffd,fee exhibit
+SC TO-T/A,xbrl-form,ffd,fee exhibit
+SC 13E3/A,xbrl-form,ffd,fee exhibit
+6-K,xbrl-form,ifrs-full us-gaap dei,foreign private issuer report
+6-K/A,xbrl-form,ifrs-full us-gaap dei,foreign private issuer report
+8-K,xbrl-form,dei cyd,cover page; cybersecurity incident item 1.05
+8-K/A,xbrl-form,dei cyd,cover page; cybersecurity incident item 1.05
+10-K,xbrl-form,us-gaap dei ecd cyd,annual report
+11-K,xbrl-form,us-gaap dei,employee plan annual report
+DEF 14A,xbrl-form,ecd,pay versus performance and other executive compensation items
+DEFR14A,xbrl-form,ecd,pay versus performance and other executive compensation items
+DEFM14A,xbrl-form,ecd ffd,merger proxy; fee exhibit
+PRE 14A,xbrl-form,ecd,pay versus performance and other executive compensation items
+PRER14A,xbrl-form,ecd,pay versus performance and other executive compensation items
+DEF 14C,xbrl-form,ecd ffd,information statement
+PRE 14C,xbrl-form,ecd ffd,information statement
+497,xbrl-form,rr oef vip cef,fund prospectus supplement
+485APOS,xbrl-form,rr oef vip,fund registration amendment
+485BPOS,xbrl-form,rr oef vip,fund registration amendment
+N-2/A,xbrl-form,cef,closed-end fund registration
+N-CSR,xbrl-form,oef,tailored shareholder report
+N-CSRS,xbrl-form,oef,tailored shareholder report
+SD,xbrl-form,rxp,resource extraction payments (item 2.01); conflict minerals (item 1.01) untagged
+SC 13G,xml-legacy,SCHEDULE 13D/G XML,filed as XML from 2024-12-18
+SC 13G/A,xml-legacy,SCHEDULE 13D/G XML,filed as XML from 2024-12-18
+SC 13D,xml-legacy,SCHEDULE 13D/G XML,filed as XML from 2024-12-18
+SC 13D/A,xml-legacy,SCHEDULE 13D/G XML,filed as XML from 2024-12-18
+497K,companion,rr oef,summary prospectus; its risk/return data is tagged in 485BPOS and 497
+497VPU,companion,vip,variable product updating summary prospectus; vip is tagged in 485BPOS
+497VPI,companion,vip,variable product initial summary prospectus; vip is tagged in 485BPOS
+497VPSUB,companion,vip,variable product summary prospectus substitution
+ARS,companion,us-gaap dei,annual report to security holders; financial statements usually also in the 10-K
+10-D,companion,ABS-EE XML dei,asset-backed distribution report; asset-level data in ABS-EE for some asset classes
+10-D/A,companion,ABS-EE XML dei,asset-backed distribution report
+1-U,companion,Regulation A XML,Regulation A current report; offering data in Form 1-A and 1-K XML
+1-SA,companion,Regulation A XML us-gaap,Regulation A semiannual report with financial statements
+253G2,companion,Regulation A XML,Regulation A offering circular; offering data in Form 1-A XML
+N-VPFS,companion,us-gaap,financial statements of variable insurance separate accounts
+NT 10-Q,companion,dei,notice of late filing (Form 12b-25); cover data of the late report
+NT 10-K,companion,dei,notice of late filing (Form 12b-25); cover data of the late report
+NT 20-F,companion,dei,notice of late filing (Form 12b-25); cover data of the late report
+8-A12B,companion,dei,registration of a listed class; dei security elements
+8-A12B/A,companion,dei,registration of a listed class; dei security elements
+CERT,companion,dei,exchange certification of a listed class; dei security elements
+15-12G,companion,dei,deregistration of a class; dei security elements
+15-15D,companion,dei,suspension of reporting; dei security elements
+25,companion,dei,delisting notice; dei security elements
+FWP,none,,free writing prospectus; term sheets for 424B2 notes
+CORRESP,none,,correspondence with SEC staff
+UPLOAD,none,,SEC staff letter
+DRSLTR,none,,correspondence on a draft registration statement
+EFFECT,none,,SEC notice of effectiveness
+QUALIF,none,,SEC notice of qualification
+SEC STAFF ACTIO,none,,SEC action
+SEC STAFF LETTE,none,,SEC letter
+APP NTC,none,,SEC notice on an application
+APP ORDR,none,,SEC order on an application
+40-APP,none,,exemptive application
+40-APP/A,none,,exemptive application
+CT ORDER,none,,confidential treatment order
+RW,none,,registration withdrawal request
+AW,none,,amendment withdrawal request
+DEFA14A,none,,additional proxy soliciting material
+DFAN14A,none,,proxy soliciting material by others
+PX14A6G,none,,exempt solicitation notice
+425,none,,business combination communication
+SC TO-C,none,,tender offer communication
+SC 14D9/A,none,,tender offer recommendation
+497J,none,,certification of no change
+497AD,none,,fund advertisement
+485BXT,none,,extension of an effective date
+S-8 POS,none,,post-effective amendment to an S-8
+ABS-15G,none,,asset-backed repurchase and review disclosures
+ABS-15G/A,none,,asset-backed repurchase and review disclosures
+40-17G,none,,fidelity bond filing
+40-17F2,none,,custody examination certificate
+19B-4E,none,,exchange notice of a new derivative product
+N-23C3A,none,,interval fund repurchase notice
+N-23C-2,none,,closed-end fund redemption notice
+IRANNOTICE,none,,notice of Iran-related disclosure
+F-X,none,,appointment of agent for service
+F-6EF,none,,depositary share registration
+F-6 POS,none,,depositary share registration amendment
+18-K/A,none,,foreign government annual report
+DSTRBRPT,none,,development bank distribution report
+SUPPL,none,,voluntary supplemental material
+N-8A,none,,investment company notification of registration
+NT NPORT-P,none,,notice of late N-PORT
+10-Q,xbrl-form,us-gaap dei,quarterly report
+10-12G,xbrl-form,us-gaap dei,registration of a class of securities with financial statements
+N-2,xbrl-form,cef,closed-end fund registration
+N-CSR/A,xbrl-form,oef,tailored shareholder report
+424B8,xbrl-form,ffd,fee exhibit
+PREM14A,xbrl-form,ecd ffd,merger proxy; fee exhibit
+PREC14A,xbrl-form,ecd,contested proxy
+DEFC14A,xbrl-form,ecd,contested proxy
+N-8F NTC,none,,SEC notice on a deregistration application
+N-8F ORDR,none,,SEC order on a deregistration application
+REVOKED,none,,SEC revocation of registration
+DEL AM,none,,delaying amendment

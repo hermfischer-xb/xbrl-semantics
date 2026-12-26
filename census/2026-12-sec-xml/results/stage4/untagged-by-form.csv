@@ -1,0 +1,338 @@
+form,tier,structure,untagged,filings,xbrl_share,note
+424B2,xbrl-form,ffd,187092,307384,0.3913,fee exhibit when the prospectus pays fees
+6-K,xbrl-form,ifrs-full us-gaap dei,79909,82003,0.0255,foreign private issuer report
+FWP,none,,72596,72596,0.0000,free writing prospectus; term sheets for 424B2 notes
+497K,companion,rr oef,63462,63462,0.0000,summary prospectus; its risk/return data is tagged in 485BPOS and 497
+10-D,companion,ABS-EE XML dei,28773,28773,0.0000,asset-backed distribution report; asset-level data in ABS-EE for some asset classes
+497,xbrl-form,rr oef vip cef,25237,34213,0.2624,fund prospectus supplement
+SC 13G/A,xml-legacy,SCHEDULE 13D/G XML,22720,22720,0.0000,filed as XML from 2024-12-18
+424B3,xbrl-form,ffd cef,22224,24079,0.0770,fee exhibit; cef for closed-end funds
+CORRESP,none,,20374,20374,0.0000,correspondence with SEC staff
+DEFA14A,none,,19574,19907,0.0167,additional proxy soliciting material
+497J,none,,14668,14668,0.0000,certification of no change
+UPLOAD,none,,14422,14422,0.0000,SEC staff letter
+425,none,,11910,12039,0.0107,business combination communication
+EFFECT,none,,11800,11800,0.0000,SEC notice of effectiveness
+485BXT,none,,10062,10062,0.0000,extension of an effective date
+ARS,companion,us-gaap dei,9401,9401,0.0000,annual report to security holders; financial statements usually also in the 10-K
+497VPU,companion,vip,8576,8576,0.0000,variable product updating summary prospectus; vip is tagged in 485BPOS
+SC 13G,xml-legacy,SCHEDULE 13D/G XML,7956,7956,0.0000,filed as XML from 2024-12-18
+424B5,xbrl-form,ffd cef,7687,9450,0.1866,fee exhibit; cef for closed-end funds
+ABS-15G,none,,7643,7667,0.0031,asset-backed repurchase and review disclosures
+S-8 POS,none,,5737,5737,0.0000,post-effective amendment to an S-8
+1-U,companion,Regulation A XML,5393,5393,0.0000,Regulation A current report; offering data in Form 1-A and 1-K XML
+DEF 14A,xbrl-form,ecd,5150,15590,0.6697,pay versus performance and other executive compensation items
+SC 13D/A,xml-legacy,SCHEDULE 13D/G XML,4683,4688,0.0011,filed as XML from 2024-12-18
+CERT,companion,dei,4680,4680,0.0000,exchange certification of a listed class; dei security elements
+497VPI,companion,vip,4628,4628,0.0000,variable product initial summary prospectus; vip is tagged in 485BPOS
+8-A12B,companion,dei,4508,4509,0.0002,registration of a listed class; dei security elements
+8-K,xbrl-form,dei cyd,4412,195992,0.9775,cover page; cybersecurity incident item 1.05
+485APOS,xbrl-form,rr oef vip,4199,4244,0.0106,fund registration amendment
+485BPOS,xbrl-form,rr oef vip,3881,14554,0.7333,fund registration amendment
+NT 10-Q,companion,dei,3755,3755,0.0000,notice of late filing (Form 12b-25); cover data of the late report
+S-8,xbrl-form,ffd,3320,7723,0.5701,fee exhibit
+S-6,xbrl-form,ffd,3111,3141,0.0096,fee exhibit
+40-17G,none,,3061,3063,0.0007,fidelity bond filing
+S-1/A,xbrl-form,ffd us-gaap dei,2989,4827,0.3808,fee exhibit; financial statements
+SD,xbrl-form,rxp,2963,3493,0.1517,resource extraction payments (item 2.01); conflict minerals (item 1.01) untagged
+N-CSRS,xbrl-form,oef,2840,9810,0.7105,tailored shareholder report
+PRE 14A,xbrl-form,ecd,2670,4548,0.4129,pay versus performance and other executive compensation items
+N-CSR,xbrl-form,oef,2663,9529,0.7205,tailored shareholder report
+POS AM,xbrl-form,ffd us-gaap,2630,3176,0.1719,fee exhibit; financial statements
+10-K,xbrl-form,us-gaap dei ecd cyd,2615,19463,0.8656,annual report
+487,xbrl-form,ffd,2293,2619,0.1245,fee exhibit
+NT 10-K,companion,dei,2269,2269,0.0000,notice of late filing (Form 12b-25); cover data of the late report
+DFAN14A,none,,2108,2110,0.0009,proxy soliciting material by others
+F-1/A,xbrl-form,ffd ifrs-full us-gaap,2034,2474,0.1778,fee exhibit; financial statements
+DRS/A,xbrl-form,ffd us-gaap ifrs-full,2026,2034,0.0039,draft registration statement released after review
+N-VPFS,companion,us-gaap,1960,1960,0.0000,financial statements of variable insurance separate accounts
+19B-4E,none,,1914,1914,0.0000,exchange notice of a new derivative product
+DRS,xbrl-form,ffd us-gaap ifrs-full,1790,1794,0.0022,draft registration statement released after review
+40-17F2,none,,1739,1740,0.0006,custody examination certificate
+11-K,xbrl-form,us-gaap dei,1707,2530,0.3253,employee plan annual report
+N-23C3A,none,,1584,1584,0.0000,interval fund repurchase notice
+SC TO-I/A,xbrl-form,ffd,1577,2203,0.2842,fee exhibit
+424B4,xbrl-form,ffd cef,1556,1588,0.0202,fee exhibit; cef for closed-end funds
+S-3,xbrl-form,ffd,1438,2777,0.4822,fee exhibit
+ABS-15G/A,none,,1373,1373,0.0000,asset-backed repurchase and review disclosures
+15-12G,companion,dei,1343,1343,0.0000,deregistration of a class; dei security elements
+N-VP,unclassified,,1246,1246,0.0000,
+N-30B-2,unclassified,,1189,1189,0.0000,
+1-SA,companion,Regulation A XML us-gaap,1124,1124,0.0000,Regulation A semiannual report with financial statements
+253G2,companion,Regulation A XML,1114,1114,0.0000,Regulation A offering circular; offering data in Form 1-A XML
+POS EX,xbrl-form,ffd,1111,1334,0.1672,fee exhibit
+DRSLTR,none,,1075,1075,0.0000,correspondence on a draft registration statement
+497AD,none,,1059,1059,0.0000,fund advertisement
+N-VP/A,unclassified,,1037,1037,0.0000,
+FOCUSN,unclassified,,1035,1035,0.0000,
+SC 13D,xml-legacy,SCHEDULE 13D/G XML,1024,1024,0.0000,filed as XML from 2024-12-18
+DEF 14C,xbrl-form,ecd ffd,1006,1057,0.0482,information statement
+RW,none,,986,986,0.0000,registration withdrawal request
+S-1,xbrl-form,ffd us-gaap dei,926,2993,0.6906,fee exhibit; financial statements
+6-K/A,xbrl-form,ifrs-full us-gaap dei,896,984,0.0894,foreign private issuer report
+SC TO-I,xbrl-form,ffd,893,1758,0.4920,fee exhibit
+F-6EF,none,,878,878,0.0000,depositary share registration
+PX14A6G,none,,796,796,0.0000,exempt solicitation notice
+S-3/A,xbrl-form,ffd,795,890,0.1067,fee exhibit
+40-APP/A,none,,780,781,0.0013,exemptive application
+DEFM14A,xbrl-form,ecd ffd,716,749,0.0441,merger proxy; fee exhibit
+QUALIF,none,,688,688,0.0000,SEC notice of qualification
+497VPSUB,companion,vip,670,670,0.0000,variable product summary prospectus substitution
+PRE 14C,xbrl-form,ecd ffd,654,672,0.0268,information statement
+IRANNOTICE,none,,648,648,0.0000,notice of Iran-related disclosure
+S-4/A,xbrl-form,ffd us-gaap,633,1173,0.4604,fee exhibit; financial statements
+40-APP,none,,601,602,0.0017,exemptive application
+AW,none,,560,560,0.0000,amendment withdrawal request
+NT 20-F,companion,dei,560,560,0.0000,notice of late filing (Form 12b-25); cover data of the late report
+SC TO-T/A,xbrl-form,ffd,547,550,0.0055,fee exhibit
+SEC STAFF ACTIO,none,,539,539,0.0000,SEC action
+S-6/A,xbrl-form,ffd,514,597,0.1390,fee exhibit
+F-6 POS,none,,471,471,0.0000,depositary share registration amendment
+S-3ASR,xbrl-form,ffd,459,1713,0.7320,fee exhibit
+PRER14A,xbrl-form,ecd,456,568,0.1972,pay versus performance and other executive compensation items
+N-14,unclassified,,454,454,0.0000,
+N-23C-2,none,,450,450,0.0000,closed-end fund redemption notice
+F-X,none,,444,444,0.0000,appointment of agent for service
+15-15D,companion,dei,441,441,0.0000,suspension of reporting; dei security elements
+DEFR14A,xbrl-form,ecd,440,592,0.2568,pay versus performance and other executive compensation items
+SC 13E3/A,xbrl-form,ffd,437,443,0.0135,fee exhibit
+F-1,xbrl-form,ffd ifrs-full us-gaap,434,1073,0.5955,fee exhibit; financial statements
+SC 14D9/A,none,,427,427,0.0000,tender offer recommendation
+POS AMI,xbrl-form,cef oef,410,507,0.1913,investment company post-effective amendment
+424B7,xbrl-form,ffd,405,722,0.4391,fee exhibit
+APP NTC,none,,404,404,0.0000,SEC notice on an application
+18-K/A,none,,403,405,0.0049,foreign government annual report
+DSTRBRPT,none,,402,402,0.0000,development bank distribution report
+25,companion,dei,382,382,0.0000,delisting notice; dei security elements
+POSASR,xbrl-form,ffd,380,467,0.1863,fee exhibit
+10-D/A,companion,ABS-EE XML dei,379,379,0.0000,asset-backed distribution report
+APP ORDR,none,,368,368,0.0000,SEC order on an application
+SC TO-C,none,,357,360,0.0083,tender offer communication
+NT NPORT-P,none,,356,356,0.0000,notice of late N-PORT
+F-3,xbrl-form,ffd,347,773,0.5511,fee exhibit
+N-2/A,xbrl-form,cef,334,850,0.6071,closed-end fund registration
+F-3/A,xbrl-form,ffd,332,359,0.0752,fee exhibit
+N-8A,none,,331,331,0.0000,investment company notification of registration
+SUPPL,none,,329,329,0.0000,voluntary supplemental material
+8-A12B/A,companion,dei,328,328,0.0000,registration of a listed class; dei security elements
+424H,xbrl-form,ffd,327,427,0.2342,fee exhibit
+F-4/A,xbrl-form,ffd ifrs-full us-gaap,321,439,0.2688,fee exhibit; financial statements
+10-12G/A,xbrl-form,us-gaap dei,305,311,0.0193,registration of a class of securities with financial statements
+N-30D,unclassified,,298,298,0.0000,
+N-8F NTC,none,,283,283,0.0000,SEC notice on a deregistration application
+305B2,unclassified,,280,281,0.0036,
+N-8F,unclassified,,278,278,0.0000,
+10-Q,xbrl-form,us-gaap dei,275,51048,0.9946,quarterly report
+N-8F ORDR,none,,271,271,0.0000,SEC order on a deregistration application
+REVOKED,none,,266,266,0.0000,SEC revocation of registration
+N-2,xbrl-form,cef,263,573,0.5410,closed-end fund registration
+PREC14A,xbrl-form,ecd,250,323,0.2260,contested proxy
+SEC STAFF LETTE,none,,237,237,0.0000,SEC letter
+DEFC14A,xbrl-form,ecd,229,298,0.2315,contested proxy
+DEL AM,none,,221,221,0.0000,delaying amendment
+10-12G,xbrl-form,us-gaap dei,212,223,0.0493,registration of a class of securities with financial statements
+424B8,xbrl-form,ffd,211,388,0.4562,fee exhibit
+SC14D9C,unclassified,,210,211,0.0047,
+40-17F1,unclassified,,194,194,0.0000,
+N-CSR/A,xbrl-form,oef,189,513,0.6316,tailored shareholder report
+PREM14A,xbrl-form,ecd ffd,188,443,0.5756,merger proxy; fee exhibit
+40-24B2,unclassified,,186,186,0.0000,
+N-14/A,unclassified,,182,182,0.0000,
+F-6,unclassified,,179,179,0.0000,
+CB/A,unclassified,,175,175,0.0000,
+N-4,unclassified,,172,172,0.0000,
+CB,unclassified,,170,170,0.0000,
+8-K/A,xbrl-form,dei cyd,162,4459,0.9637,cover page; cybersecurity incident item 1.05
+1-A-W,unclassified,,156,156,0.0000,
+S-4,unclassified,,150,666,0.7748,
+SC 14D9,unclassified,,146,146,0.0000,
+8-A12G,unclassified,,137,137,0.0000,
+G-FIN/A,unclassified,,133,133,0.0000,
+40-17G/A,unclassified,,127,127,0.0000,
+DFRN14A,unclassified,,126,126,0.0000,
+N-8F/A,unclassified,,126,126,0.0000,
+N-1A/A,unclassified,,114,164,0.3049,
+PRRN14A,unclassified,,109,109,0.0000,
+486APOS,unclassified,,106,119,0.1092,
+18-K,unclassified,,105,107,0.0187,
+NRSRO-UPD,unclassified,,98,98,0.0000,
+N-14 8C/A,unclassified,,95,117,0.1880,
+APP WDG,unclassified,,91,91,0.0000,
+424I,unclassified,,90,213,0.5775,
+S-1MEF,unclassified,,89,199,0.5528,
+10-12B/A,unclassified,,89,94,0.0532,
+NT N-CEN,unclassified,,89,89,0.0000,
+424B1,unclassified,,85,105,0.1905,
+N-VPFS/A,unclassified,,81,81,0.0000,
+NT-NCSR,unclassified,,79,79,0.0000,
+10-K/A,unclassified,,77,2192,0.9649,
+F-10/A,unclassified,,76,82,0.0732,
+N-1A,unclassified,,76,77,0.0130,
+F-10,unclassified,,71,172,0.5872,
+SF-3/A,unclassified,,69,70,0.0143,
+CT ORDER,none,,68,68,0.0000,confidential treatment order
+PRER14C,unclassified,,67,76,0.1184,
+SC 14F1,unclassified,,67,67,0.0000,
+N-CSRS/A,unclassified,,65,160,0.5938,
+SC TO-T,unclassified,,65,142,0.5423,
+253G1,unclassified,,64,64,0.0000,
+20-F,unclassified,,63,3170,0.9801,
+486BXT,unclassified,,63,69,0.0870,
+F-3ASR,unclassified,,61,167,0.6347,
+MSD/A,unclassified,,61,61,0.0000,
+N-54A,unclassified,,60,60,0.0000,
+QRTLYRPT,unclassified,,60,60,0.0000,
+F-N,unclassified,,59,59,0.0000,
+SC 13E3,unclassified,,57,120,0.5250,
+F-4,unclassified,,55,135,0.5926,
+DEFM14C,unclassified,,54,55,0.0182,
+APP WD,unclassified,,54,54,0.0000,
+SF-3,unclassified,,53,58,0.0862,
+S-11/A,unclassified,,52,66,0.2121,
+NT 10-Q/A,unclassified,,51,51,0.0000,
+S-3DPOS,unclassified,,50,50,0.0000,
+F-10POS,unclassified,,47,47,0.0000,
+N-14 8C,unclassified,,46,87,0.4713,
+15F-12B,unclassified,,46,46,0.0000,
+N-6,unclassified,,44,44,0.0000,
+ARS/A,unclassified,,42,42,0.0000,
+10-12B,unclassified,,40,45,0.1111,
+DEFA14C,unclassified,,40,41,0.0244,
+1-U/A,unclassified,,40,40,0.0000,
+NT 11-K,unclassified,,40,40,0.0000,
+NT-NCEN,unclassified,,39,39,0.0000,
+S-B,unclassified,,36,36,0.0000,
+RW WD,unclassified,,35,35,0.0000,
+20-F/A,unclassified,,33,384,0.9141,
+20FR12B/A,unclassified,,33,33,0.0000,
+40-33,unclassified,,33,33,0.0000,
+40FR12B,unclassified,,33,33,0.0000,
+F-X/A,unclassified,,33,33,0.0000,
+40-6B/A,unclassified,,32,32,0.0000,
+F-1MEF,unclassified,,31,50,0.3800,
+NRSRO-CE,unclassified,,31,31,0.0000,
+N-54C,unclassified,,30,30,0.0000,
+SF-1/A,unclassified,,29,34,0.1471,
+PREM14C,unclassified,,28,48,0.4167,
+40-8B25,unclassified,,28,28,0.0000,
+NT 10-K/A,unclassified,,28,28,0.0000,
+N-4/A,unclassified,,27,59,0.5424,
+20FR12B,unclassified,,27,31,0.1290,
+ANNLRPT,unclassified,,27,27,0.0000,
+DOSLTR,unclassified,,27,27,0.0000,
+F-6/A,unclassified,,26,26,0.0000,
+8-A12G/A,unclassified,,26,26,0.0000,
+1-SA/A,unclassified,,25,25,0.0000,
+S-3MEF,unclassified,,24,46,0.4783,
+T-3/A,unclassified,,24,24,0.0000,
+8-K12B,unclassified,,23,83,0.7229,
+40FR12B/A,unclassified,,23,23,0.0000,
+N-8A/A,unclassified,,23,23,0.0000,
+11-K/A,unclassified,,22,33,0.3333,
+S-11,unclassified,,21,47,0.5532,
+S-B/A,unclassified,,21,21,0.0000,
+DEFR14C,unclassified,,20,20,0.0000,
+15-12G/A,unclassified,,20,20,0.0000,
+TACO,unclassified,,20,20,0.0000,
+253G3,unclassified,,19,19,0.0000,
+424H/A,unclassified,,18,19,0.0526,
+T-3,unclassified,,18,18,0.0000,
+N-6/A,unclassified,,16,37,0.5676,
+40-6B,unclassified,,16,16,0.0000,
+SF-1,unclassified,,14,21,0.3333,
+DEFN14A,unclassified,,14,14,0.0000,
+N-18F1,unclassified,,14,14,0.0000,
+NT-NCSR/A,unclassified,,14,14,0.0000,
+1-A-W/A,unclassified,,14,14,0.0000,
+N-6F,unclassified,,14,14,0.0000,
+N-6F/A,unclassified,,13,13,0.0000,
+40-F/A,unclassified,,11,44,0.7500,
+N-23C3A/A,unclassified,,11,11,0.0000,
+PREN14A,unclassified,,11,11,0.0000,
+6B NTC,unclassified,,11,11,0.0000,
+486BPOS,unclassified,,10,628,0.9841,
+AW WD,unclassified,,10,10,0.0000,
+POS462C,unclassified,,10,10,0.0000,
+10-Q/A,unclassified,,9,994,0.9909,
+8-K12G3,unclassified,,9,17,0.4706,
+DSTRBRPT/A,unclassified,,9,9,0.0000,
+6B ORDR,unclassified,,9,9,0.0000,
+15F-12G,unclassified,,9,9,0.0000,
+SC14D9F/A,unclassified,,9,9,0.0000,
+S-3D,unclassified,,8,18,0.5556,
+SD/A,unclassified,,8,15,0.4667,
+MSDCO,unclassified,,8,8,0.0000,
+NTFNCSR,unclassified,,8,8,0.0000,
+NTFNCEN,unclassified,,8,8,0.0000,
+S-4 POS,unclassified,,7,8,0.1250,
+20FR12G/A,unclassified,,7,7,0.0000,
+F-N/A,unclassified,,6,6,0.0000,
+NRSRO-CE/A,unclassified,,6,6,0.0000,
+ANNLRPT/A,unclassified,,6,6,0.0000,
+N-8B-2/A,unclassified,,6,6,0.0000,
+POS 8C,unclassified,,5,21,0.7619,
+SC14D1F/A,unclassified,,5,6,0.1667,
+SC13E4F/A,unclassified,,5,5,0.0000,
+F-3DPOS,unclassified,,5,5,0.0000,
+ADV-H-T,unclassified,,5,5,0.0000,
+40-F,unclassified,,4,436,0.9908,
+F-10EF,unclassified,,4,29,0.8621,
+S-4MEF,unclassified,,4,11,0.6364,
+20FR12G,unclassified,,4,4,0.0000,
+SPDSCL,unclassified,,4,4,0.0000,
+15F-15D,unclassified,,4,4,0.0000,
+40-17GCS,unclassified,,4,4,0.0000,
+SC 14F1/A,unclassified,,4,4,0.0000,
+15-15D/A,unclassified,,4,4,0.0000,
+NT-NCEN/A,unclassified,,4,4,0.0000,
+40-8F-2/A,unclassified,,4,4,0.0000,
+N-2ASR,unclassified,,3,81,0.9630,
+F-3D,unclassified,,3,6,0.5000,
+F-3MEF,unclassified,,3,4,0.2500,
+F-4MEF,unclassified,,3,3,0.0000,
+FOCUSN/A,unclassified,,3,3,0.0000,
+G-FIN,unclassified,,3,3,0.0000,
+SC 14N,unclassified,,3,3,0.0000,
+NT 20-F/A,unclassified,,3,3,0.0000,
+STOP ORDER,unclassified,,3,3,0.0000,
+F-80,unclassified,,3,3,0.0000,
+N-8B-2,unclassified,,3,3,0.0000,
+APP WD/A,unclassified,,3,3,0.0000,
+T-6/A,unclassified,,3,3,0.0000,
+G-FINW,unclassified,,3,3,0.0000,
+SP 15D2,unclassified,,2,17,0.8824,
+N-2MEF,unclassified,,2,8,0.7500,
+S-11MEF,unclassified,,2,4,0.5000,
+40FR12G,unclassified,,2,3,0.3333,
+1-Z-W,unclassified,,2,2,0.0000,
+F-7,unclassified,,2,2,0.0000,
+N-23C3C,unclassified,,2,2,0.0000,
+NT N-MFP2,unclassified,,2,2,0.0000,
+MSDW,unclassified,,2,2,0.0000,
+253G4,unclassified,,2,2,0.0000,
+424A,unclassified,,2,2,0.0000,
+7-M,unclassified,,2,2,0.0000,
+8-M,unclassified,,2,2,0.0000,
+CANCELLATION-MA,unclassified,,2,2,0.0000,
+40-17F2/A,unclassified,,2,2,0.0000,
+N-23C-2/A,unclassified,,2,2,0.0000,
+N-54A/A,unclassified,,2,2,0.0000,
+25/A,unclassified,,2,2,0.0000,
+40-17F1/A,unclassified,,2,2,0.0000,
+N-23C3B,unclassified,,2,2,0.0000,
+8-K12B/A,unclassified,,1,10,0.9000,
+N-23C3C/A,unclassified,,1,1,0.0000,
+11-KT,unclassified,,1,1,0.0000,
+19B-4,unclassified,,1,1,0.0000,
+N-8B-4/A,unclassified,,1,1,0.0000,
+305B2/A,unclassified,,1,1,0.0000,
+NT 11-K/A,unclassified,,1,1,0.0000,
+NT 15D2,unclassified,,1,1,0.0000,
+T-6,unclassified,,1,1,0.0000,
+40-8F-2,unclassified,,1,1,0.0000,
+SEC ACTION,unclassified,,1,1,0.0000,
+40-33/A,unclassified,,1,1,0.0000,
+40FR12G/A,unclassified,,1,1,0.0000,
+POS462B,unclassified,,1,1,0.0000,
+SC14D9F,unclassified,,1,1,0.0000,
+F-80POS,unclassified,,1,1,0.0000,

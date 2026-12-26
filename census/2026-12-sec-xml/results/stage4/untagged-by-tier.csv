@@ -1,0 +1,7 @@
+tier,form_types,untagged_filings,share_of_untagged,share_of_all
+xbrl-form,60,396070,0.4923,0.1514
+xml-legacy,4,36383,0.0452,0.0139
+companion,20,143746,0.1787,0.0549
+none,45,215263,0.2675,0.0823
+unclassified,208,13136,0.0163,0.0050
+all,337,804598,1.0000,0.3075

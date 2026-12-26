@@ -16,7 +16,7 @@ the XBRL International working groups and draws on no non-public working-group m
 |---|---|
 | [`census/`](census/) | Measurements over filing corpora. Each study sits in a dated folder and is not changed after publication; later runs get a new folder. |
 | [`census/2026-12-sec/`](census/2026-12-sec/) | 378,658 SEC XBRL filings (2024-01 to 2026-10): share of custom (filer-defined) concepts, and how many filer sections and facts can be matched to FASB, SRT and IFRS standard sections. |
-| [`census/2026-12-sec-xml/`](census/2026-12-sec-xml/) | EDGAR forms filed as XML rather than XBRL: filings by form type 2024–2026 (51.5% of all filings, against 17.8% with XBRL), an inventory of the 33 XML technical specifications, and how they would map to XBRL taxonomies and to FIBO. |
+| [`census/2026-12-sec-xml/`](census/2026-12-sec-xml/) | EDGAR forms filed as XML rather than XBRL: filings by form type 2024–2026 (51.5% of all filings, against 17.8% with XBRL), an inventory of the 33 XML technical specifications, how they would map to XBRL taxonomies and to FIBO, which HTML and PDF documents travel with them, and the 22.0% of filings with neither XML nor XBRL whose form has a published structure. |
 | [`neptune/`](neptune/) | Filings as RDF named graphs for a graph store such as Amazon Neptune. |
 | [`neptune/rdf-sample/`](neptune/rdf-sample/) | Two public 10-K filings as N-Quads, five SPARQL queries across them, and their results. |
 | [`tavi/`](tavi/) | Experiments with the published Tavi working draft. |
